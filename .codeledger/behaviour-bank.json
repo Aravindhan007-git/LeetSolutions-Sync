@@ -160,6 +160,24 @@
       "Binary Tree"
     ]
   },
+  "leetcode::contains-duplicate": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "contains-duplicate",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797054352768
+      }
+    ],
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
   "leetcode::count-complete-subarrays-in-an-array": {
     "difficulty": "Medium",
     "lang": "Python3",

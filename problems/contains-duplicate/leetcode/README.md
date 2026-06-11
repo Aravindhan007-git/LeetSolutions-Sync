@@ -8,7 +8,7 @@
 | Topics | Array, Hash Table, Sorting |
 | Solved | 2026-06-11 |
 | Runtime | 0 ms (beats 100%) |
-| Memory | 31.3 MB (beats 93.00950000000003%) |
+| Memory | 31.3 MB (beats 94.10289999999998%) |
 
 ## Problem Statement
 
