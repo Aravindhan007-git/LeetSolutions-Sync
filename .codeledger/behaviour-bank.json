@@ -481,6 +481,24 @@
       "Backtracking"
     ]
   },
+  "leetcode::permutations-ii": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "permutations-ii",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796194568243
+      }
+    ],
+    "tags": [
+      "Array",
+      "Backtracking",
+      "Sorting"
+    ]
+  },
   "leetcode::plus-one": {
     "difficulty": "Easy",
     "lang": "Python3",

@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-02T06:42:08.756Z",
+  "updatedAt": "2026-12-02T06:56:08.350Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 112,
+    "total": 113,
     "easy": 78,
-    "medium": 30,
+    "medium": 31,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 112
+      "leetcode": 113
     },
     "byLang": {
-      "Python3": 102,
+      "Python3": 103,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 56,
+      "Array": 57,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Database": 1,
@@ -5113,6 +5113,82 @@
       "elapsedSeconds": 0,
       "hasSimilar": true,
       "submissionsUrl": "https://leetcode.com/problems/permutations/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/permutations/leetcode/lc-permutations.py",
+        "problems/permutations/leetcode/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
+    },
+    {
+      "id": "lc-permutations-ii",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Permutations II",
+      "titleSlug": "permutations-ii",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "tags": [
+        "Array",
+        "Backtracking",
+        "Sorting"
+      ],
+      "canonical": null,
+      "readmeContent": "# [47] Permutations II\n**Difficulty:** Medium  |  **Acceptance:** 64.6%  |  **Likes:** 9336 / **Dislikes:** 167\n**Tags:** `Array`, `Backtracking`, `Sorting`\n## Problem\nGiven a collection of numbers, nums,&nbsp;that might contain duplicates, return all possible unique permutations in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,1,2]\nOutput:\n[[1,1,2],\n [1,2,1],\n [2,1,1]]\n\nExample 2:\n\nInput: nums = [1,2,3]\nOutput: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 8\n\t-10 <= nums[i] <= 10\n## My Submission\n\n- Runtime: 663 ms (beats 5.0%)\n- Memory: 41.3 MB (beats 11.7%)\n\n## Similar Problems\n\n- [Next Permutation](https://leetcode.com/problems/next-permutation/) — Medium\n- [Permutations](https://leetcode.com/problems/permutations/) — Medium\n- [Number of Squareful Arrays](https://leetcode.com/problems/number-of-squareful-arrays/) — Hard\n",
+      "code": "class Solution:\n    def permuteUnique(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def per(l,path):\n            if len(l) == 0:\n                res.append(path)\n                return\n            for i in range(len(l)):\n                per(l[:i]+l[i+1:],path+[l[i]])\n        per(nums,[])\n        ans = []\n        for v in res:\n            if v not in ans:\n                ans.append(v)\n\n        return ans\n",
+      "files": [
+        {
+          "path": "problems/lc-permutations-ii/lc-permutations-ii.py",
+          "content": "class Solution:\n    def permuteUnique(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def per(l,path):\n            if len(l) == 0:\n                res.append(path)\n                return\n            for i in range(len(l)):\n                per(l[:i]+l[i+1:],path+[l[i]])\n        per(nums,[])\n        ans = []\n        for v in res:\n            if v not in ans:\n                ans.append(v)\n\n        return ans\n"
+        },
+        {
+          "path": "problems/lc-permutations-ii/README.md",
+          "content": "# [47] Permutations II\n**Difficulty:** Medium  |  **Acceptance:** 64.6%  |  **Likes:** 9336 / **Dislikes:** 167\n**Tags:** `Array`, `Backtracking`, `Sorting`\n## Problem\nGiven a collection of numbers, nums,&nbsp;that might contain duplicates, return all possible unique permutations in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,1,2]\nOutput:\n[[1,1,2],\n [1,2,1],\n [2,1,1]]\n\nExample 2:\n\nInput: nums = [1,2,3]\nOutput: [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 8\n\t-10 <= nums[i] <= 10\n## My Submission\n\n- Runtime: 663 ms (beats 5.0%)\n- Memory: 41.3 MB (beats 11.7%)\n\n## Similar Problems\n\n- [Next Permutation](https://leetcode.com/problems/next-permutation/) — Medium\n- [Permutations](https://leetcode.com/problems/permutations/) — Medium\n- [Number of Squareful Arrays](https://leetcode.com/problems/number-of-squareful-arrays/) — Hard\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "663 ms",
+      "memory": "41.3 MB",
+      "runtimePct": 5.0081999999999995,
+      "memoryPct": 11.712399999999981,
+      "timestamp": 1796194446000,
+      "acRate": 64.58253475255813,
+      "likes": 9336,
+      "dislikes": 167,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "next-permutation",
+          "title": "Next Permutation",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "permutations",
+          "title": "Permutations",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "number-of-squareful-arrays",
+          "title": "Number of Squareful Arrays",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a collection of numbers, <code>nums</code>,&nbsp;that might contain duplicates, return <em>all possible unique permutations <strong>in any order</strong>.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,1,2]\n<strong>Output:</strong>\n[[1,1,2],\n [1,2,1],\n [2,1,1]]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3]\n<strong>Output:</strong> [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 8</code></li>\n\t<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/permutations-ii/submissions/",
       "notes": "",
       "methodTitle": "",
       "isDuplicate": false,

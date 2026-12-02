@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "asOf": "2026-12-02",
-  "currentStreak": 1,
+  "currentStreak": 2,
   "longestStreak": 6,
-  "freezes": 0,
-  "totalPoints": 1730,
-  "totalSolves": 112,
+  "freezes": 1,
+  "totalPoints": 1755,
+  "totalSolves": 113,
   "totalRecalls": 0,
   "byDifficulty": {
-    "Medium": 30,
+    "Medium": 31,
     "Easy": 78,
     "Hard": 4
   },
