@@ -464,6 +464,23 @@
       "Sliding Window"
     ]
   },
+  "leetcode::permutations": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "permutations",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796193728633
+      }
+    ],
+    "tags": [
+      "Array",
+      "Backtracking"
+    ]
+  },
   "leetcode::plus-one": {
     "difficulty": "Easy",
     "lang": "Python3",

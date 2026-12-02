@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "asOf": "2026-12-02",
-  "currentStreak": 0,
+  "currentStreak": 1,
   "longestStreak": 6,
   "freezes": 0,
-  "totalPoints": 1705,
-  "totalSolves": 111,
+  "totalPoints": 1730,
+  "totalSolves": 112,
   "totalRecalls": 0,
   "byDifficulty": {
-    "Medium": 29,
+    "Medium": 30,
     "Easy": 78,
     "Hard": 4
   },
   "level": 5,
   "levelName": "Engineer",
-  "activeDays": 36,
+  "activeDays": 37,
   "dailyTargetPoints": 25,
   "achievements": [
     "first-blood",
