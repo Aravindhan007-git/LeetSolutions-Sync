@@ -751,6 +751,28 @@
       "Bracket Sequences"
     ]
   },
+  "leetcode::word-break": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "word-break",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796201405141
+      }
+    ],
+    "tags": [
+      "String",
+      "Array",
+      "Hash Table",
+      "Dynamic Programming",
+      "Trie",
+      "Memoization",
+      "Brute Force Search"
+    ]
+  },
   "leetcode::word-search": {
     "difficulty": "Medium",
     "lang": "Python3",

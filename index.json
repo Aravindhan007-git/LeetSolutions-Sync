@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T06:56:08.350Z",
+  "updatedAt": "2026-12-02T08:50:05.239Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 113,
+    "total": 114,
     "easy": 78,
-    "medium": 31,
+    "medium": 32,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 113
+      "leetcode": 114
     },
     "byLang": {
-      "Python3": 103,
+      "Python3": 104,
       "MySQL": 1,
       "C": 9
     },
@@ -24,7 +24,7 @@
       "Linked List": 11,
       "Hash Table": 5,
       "Two Pointers": 10,
-      "String": 10,
+      "String": 11,
       "Backtracking": 1,
       "Grid": 1
     }
@@ -5194,7 +5194,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-permutations-ii/lc-permutations-ii.py",
+        "problems/lc-permutations-ii/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-plus-one",
@@ -8989,6 +8995,93 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-word-break",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Word Break",
+      "titleSlug": "word-break",
+      "difficulty": "Medium",
+      "topic": "Dynamic Programming",
+      "tags": [
+        "String",
+        "Array",
+        "Hash Table",
+        "Dynamic Programming",
+        "Trie",
+        "Memoization",
+        "Brute Force Search"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 139,
+            "platform": "leetcode",
+            "slug": "word-break"
+          }
+        ],
+        "canonicalId": "word-break",
+        "canonicalTitle": "Word Break",
+        "confirmedBy": "system-init",
+        "difficulty": "medium",
+        "pattern": "dp",
+        "tags": [
+          "string"
+        ],
+        "topic": "dynamic-programming",
+        "voteCount": 98
+      },
+      "readmeContent": "# [139] Word Break\n**Difficulty:** Medium  |  **Acceptance:** 50.1%  |  **Likes:** 19013 / **Dislikes:** 921\n**Tags:** `Array`, `Hash Table`, `String`, `Dynamic Programming`, `Trie`, `Memoization`, `Brute-Force Search`\n## Problem\nGiven a string s and a dictionary of strings wordDict, return true if s can be segmented into a space-separated sequence of one or more dictionary words.\n\nNote that the same word in the dictionary may be reused multiple times in the segmentation.\n\n&nbsp;\nExample 1:\n\nInput: s = \"leetcode\", wordDict = [\"leet\",\"code\"]\nOutput: true\nExplanation: Return true because \"leetcode\" can be segmented as \"leet code\".\n\nExample 2:\n\nInput: s = \"applepenapple\", wordDict = [\"apple\",\"pen\"]\nOutput: true\nExplanation: Return true because \"applepenapple\" can be segmented as \"apple pen apple\".\nNote that you are allowed to reuse a dictionary word.\n\nExample 3:\n\nInput: s = \"catsandog\", wordDict = [\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]\nOutput: false\n\n&nbsp;\nConstraints:\n\n\t1 <= s.length <= 300\n\t1 <= wordDict.length <= 1000\n\t1 <= wordDict[i].length <= 20\n\ts and wordDict[i] consist of only lowercase English letters.\n\tAll the strings of wordDict are unique.\n## My Submission\n\n- Runtime: 5 ms (beats 30.3%)\n- Memory: 19.2 MB (beats 57.8%)\n\n## Similar Problems\n\n- [Word Break II](https://leetcode.com/problems/word-break-ii/) — Hard\n- [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) — Medium\n",
+      "code": "class Solution:\n    def wordBreak(self, s: str, wordDict: list[str]) -> bool:\n        n = len(s)\n        wordDict = set(wordDict)\n        dp = [False]*(n+1)\n        dp[0] = True\n        for i in range(1,n+1):\n            for j in range(i):\n                if dp[j] and s[j:i] in wordDict:\n                    dp[i] = True\n                    break\n                    \n        return dp[n]",
+      "files": [
+        {
+          "path": "problems/word-break/leetcode/lc-word-break.py",
+          "content": "class Solution:\n    def wordBreak(self, s: str, wordDict: list[str]) -> bool:\n        n = len(s)\n        wordDict = set(wordDict)\n        dp = [False]*(n+1)\n        dp[0] = True\n        for i in range(1,n+1):\n            for j in range(i):\n                if dp[j] and s[j:i] in wordDict:\n                    dp[i] = True\n                    break\n                    \n        return dp[n]"
+        },
+        {
+          "path": "problems/word-break/README.md",
+          "content": "# [139] Word Break\n**Difficulty:** Medium  |  **Acceptance:** 50.1%  |  **Likes:** 19013 / **Dislikes:** 921\n**Tags:** `Array`, `Hash Table`, `String`, `Dynamic Programming`, `Trie`, `Memoization`, `Brute-Force Search`\n## Problem\nGiven a string s and a dictionary of strings wordDict, return true if s can be segmented into a space-separated sequence of one or more dictionary words.\n\nNote that the same word in the dictionary may be reused multiple times in the segmentation.\n\n&nbsp;\nExample 1:\n\nInput: s = \"leetcode\", wordDict = [\"leet\",\"code\"]\nOutput: true\nExplanation: Return true because \"leetcode\" can be segmented as \"leet code\".\n\nExample 2:\n\nInput: s = \"applepenapple\", wordDict = [\"apple\",\"pen\"]\nOutput: true\nExplanation: Return true because \"applepenapple\" can be segmented as \"apple pen apple\".\nNote that you are allowed to reuse a dictionary word.\n\nExample 3:\n\nInput: s = \"catsandog\", wordDict = [\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]\nOutput: false\n\n&nbsp;\nConstraints:\n\n\t1 <= s.length <= 300\n\t1 <= wordDict.length <= 1000\n\t1 <= wordDict[i].length <= 20\n\ts and wordDict[i] consist of only lowercase English letters.\n\tAll the strings of wordDict are unique.\n## My Submission\n\n- Runtime: 5 ms (beats 30.3%)\n- Memory: 19.2 MB (beats 57.8%)\n\n## Similar Problems\n\n- [Word Break II](https://leetcode.com/problems/word-break-ii/) — Hard\n- [Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "5 ms",
+      "memory": "19.2 MB",
+      "runtimePct": 30.3045,
+      "memoryPct": 57.794,
+      "timestamp": 1796201285000,
+      "acRate": 50.14922648083897,
+      "likes": 19013,
+      "dislikes": 921,
+      "similar": [
+        {
+          "difficulty": "Hard",
+          "titleSlug": "word-break-ii",
+          "title": "Word Break II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "extra-characters-in-a-string",
+          "title": "Extra Characters in a String",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a string <code>s</code> and a dictionary of strings <code>wordDict</code>, return <code>true</code> if <code>s</code> can be segmented into a space-separated sequence of one or more dictionary words.</p>\n\n<p><strong>Note</strong> that the same word in the dictionary may be reused multiple times in the segmentation.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;leetcode&quot;, wordDict = [&quot;leet&quot;,&quot;code&quot;]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Return true because &quot;leetcode&quot; can be segmented as &quot;leet code&quot;.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;applepenapple&quot;, wordDict = [&quot;apple&quot;,&quot;pen&quot;]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Return true because &quot;applepenapple&quot; can be segmented as &quot;apple pen apple&quot;.\nNote that you are allowed to reuse a dictionary word.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;catsandog&quot;, wordDict = [&quot;cats&quot;,&quot;dog&quot;,&quot;sand&quot;,&quot;and&quot;,&quot;cat&quot;]\n<strong>Output:</strong> false\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 300</code></li>\n\t<li><code>1 &lt;= wordDict.length &lt;= 1000</code></li>\n\t<li><code>1 &lt;= wordDict[i].length &lt;= 20</code></li>\n\t<li><code>s</code> and <code>wordDict[i]</code> consist of only lowercase English letters.</li>\n\t<li>All the strings of <code>wordDict</code> are <strong>unique</strong>.</li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/word-break/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-word-search",
