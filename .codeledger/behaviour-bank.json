@@ -368,6 +368,20 @@
       "Two Pointers"
     ]
   },
+  "leetcode::lc-undefined": {
+    "difficulty": "Unknown",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "lc-undefined",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796748588634
+      }
+    ],
+    "tags": []
+  },
   "leetcode::linked-list-cycle": {
     "difficulty": "Easy",
     "lang": "Python3",

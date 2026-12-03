@@ -4,13 +4,14 @@
   "currentStreak": 7,
   "longestStreak": 7,
   "freezes": 3,
-  "totalPoints": 1985,
-  "totalSolves": 124,
+  "totalPoints": 1995,
+  "totalSolves": 125,
   "totalRecalls": 0,
   "byDifficulty": {
     "Medium": 39,
     "Easy": 81,
-    "Hard": 4
+    "Hard": 4,
+    "Unknown": 1
   },
   "level": 5,
   "levelName": "Engineer",

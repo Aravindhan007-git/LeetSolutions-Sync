@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T10:57:16.746Z",
+  "updatedAt": "2026-12-08T16:49:48.792Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 124,
+    "total": 125,
     "easy": 81,
     "medium": 39,
     "hard": 4,
-    "unknownDifficulty": 0,
+    "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 124
+      "leetcode": 125
     },
     "byLang": {
-      "Python3": 114,
+      "Python3": 115,
       "MySQL": 1,
       "C": 9
     },
@@ -28,6 +28,7 @@
       "Two Pointers": 10,
       "String": 13,
       "Backtracking": 1,
+      "Untagged": 1,
       "Grid": 1
     }
   },
@@ -8456,7 +8457,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-sort-list/lc-sort-list.py",
+        "problems/lc-sort-list/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-spiral-matrix",
@@ -9425,6 +9432,47 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-undefined",
+      "forceCommit": false,
+      "submissionId": null,
+      "difficulty": "Unknown",
+      "topic": "Untagged",
+      "tags": [],
+      "canonical": null,
+      "readmeContent": null,
+      "code": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n",
+      "files": [
+        {
+          "path": "problems/lc-undefined/lc-undefined.py",
+          "content": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.2 MB",
+      "runtimePct": 100,
+      "memoryPct": 88.0849,
+      "timestamp": 1796317858000,
+      "acRate": null,
+      "likes": null,
+      "dislikes": null,
+      "similar": [],
+      "problemStatement": null,
+      "elapsedSeconds": null,
+      "hasSimilar": null,
+      "submissionsUrl": "https://leetcode.com/problems/undefined/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-unique-middle-element",
