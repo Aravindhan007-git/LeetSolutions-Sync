@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-03T06:07:15.732Z",
+  "updatedAt": "2026-12-03T17:12:59.740Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 115,
+    "total": 116,
     "easy": 79,
-    "medium": 32,
+    "medium": 33,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 115
+      "leetcode": 116
     },
     "byLang": {
-      "Python3": 105,
+      "Python3": 106,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 57,
+      "Array": 58,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Database": 1,
@@ -1887,7 +1887,7 @@
       "runtimePct": 45.88999999999976,
       "memoryPct": 62.675199999999776,
       "timestamp": 1796277896000,
-      "acRate": 56.1253145187258,
+      "acRate": 56.1255978356107,
       "likes": 4481,
       "dislikes": 261,
       "similar": [
@@ -1907,7 +1907,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-find-if-path-exists-in-graph/lc-find-if-path-exists-in-graph.py",
+        "problems/lc-find-if-path-exists-in-graph/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-find-numbers-with-even-number-of-digits::2030706461",
@@ -8047,6 +8053,101 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-subsets",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Subsets",
+      "titleSlug": "subsets",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "tags": [
+        "Array",
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 78,
+            "platform": "leetcode",
+            "slug": "subsets"
+          }
+        ],
+        "canonicalId": "subsets",
+        "canonicalTitle": "Subsets",
+        "confirmedBy": "system-init",
+        "difficulty": "medium",
+        "pattern": "backtracking",
+        "tags": [
+          "array"
+        ],
+        "topic": "backtracking",
+        "voteCount": 99
+      },
+      "readmeContent": "# [78] Subsets\n**Difficulty:** Medium  |  **Acceptance:** 83.0%  |  **Likes:** 19697 / **Dislikes:** 361\n**Tags:** `Array`, `Backtracking`, `Bit Manipulation`\n## Problem\nGiven an integer array nums of unique elements, return all possible subsets (the power set).\n\nThe solution set must not contain duplicate subsets. Return the solution in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,2,3]\nOutput: [[],[1],[2],[1,2],[3],[1,3],[2,3],[1,2,3]]\n\nExample 2:\n\nInput: nums = [0]\nOutput: [[],[0]]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 10\n\t-10 <= nums[i] <= 10\n\tAll the numbers of&nbsp;nums are unique.\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.2 MB (beats 89.2%)\n\n## Similar Problems\n\n- [Subsets II](https://leetcode.com/problems/subsets-ii/) — Medium\n- [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) — Medium\n- [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) — Hard\n- [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) — Medium\n",
+      "code": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n",
+      "files": [
+        {
+          "path": "problems/subsets/leetcode/lc-subsets.py",
+          "content": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n"
+        },
+        {
+          "path": "problems/subsets/README.md",
+          "content": "# [78] Subsets\n**Difficulty:** Medium  |  **Acceptance:** 83.0%  |  **Likes:** 19697 / **Dislikes:** 361\n**Tags:** `Array`, `Backtracking`, `Bit Manipulation`\n## Problem\nGiven an integer array nums of unique elements, return all possible subsets (the power set).\n\nThe solution set must not contain duplicate subsets. Return the solution in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,2,3]\nOutput: [[],[1],[2],[1,2],[3],[1,3],[2,3],[1,2,3]]\n\nExample 2:\n\nInput: nums = [0]\nOutput: [[],[0]]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 10\n\t-10 <= nums[i] <= 10\n\tAll the numbers of&nbsp;nums are unique.\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.2 MB (beats 89.2%)\n\n## Similar Problems\n\n- [Subsets II](https://leetcode.com/problems/subsets-ii/) — Medium\n- [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) — Medium\n- [Find Array Given Subset Sums](https://leetcode.com/problems/find-array-given-subset-sums/) — Hard\n- [Count Number of Maximum Bitwise-OR Subsets](https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.2 MB",
+      "runtimePct": 100,
+      "memoryPct": 89.21100000000001,
+      "timestamp": 1796317858000,
+      "acRate": 83.0235215792293,
+      "likes": 19697,
+      "dislikes": 361,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "subsets-ii",
+          "title": "Subsets II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "letter-case-permutation",
+          "title": "Letter Case Permutation",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "find-array-given-subset-sums",
+          "title": "Find Array Given Subset Sums",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "count-number-of-maximum-bitwise-or-subsets",
+          "title": "Count Number of Maximum Bitwise-OR Subsets",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given an integer array <code>nums</code> of <strong>unique</strong> elements, return <em>all possible</em> <span data-keyword=\"subset\"><em>subsets</em></span> <em>(the power set)</em>.</p>\n\n<p>The solution set <strong>must not</strong> contain duplicate subsets. Return the solution in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3]\n<strong>Output:</strong> [[],[1],[2],[1,2],[3],[1,3],[2,3],[1,2,3]]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0]\n<strong>Output:</strong> [[],[0]]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10</code></li>\n\t<li><code>-10 &lt;= nums[i] &lt;= 10</code></li>\n\t<li>All the numbers of&nbsp;<code>nums</code> are <strong>unique</strong>.</li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/subsets/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-third-maximum-number::2034180357",

@@ -217,6 +217,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796278035630
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796282525594
       }
     ],
     "tags": [
@@ -721,6 +726,24 @@
       "Array",
       "Matrix",
       "Simulation"
+    ]
+  },
+  "leetcode::subsets": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "subsets",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796317979644
+      }
+    ],
+    "tags": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation"
     ]
   },
   "leetcode::two-sum": {
