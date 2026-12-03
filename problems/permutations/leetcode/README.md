@@ -7,8 +7,8 @@
 | Problem ID | `lc-permutations` |
 | Topics | Array, Backtracking |
 | Solved | 2026-12-02 |
-| Runtime | 1 ms (beats 64.1144%) |
-| Memory | 19.3 MB (beats 70.40769999999999%) |
+| Runtime | 1 ms (beats 64.5786%) |
+| Memory | 19.3 MB (beats 69.81380000000001%) |
 
 ## Problem Statement
 

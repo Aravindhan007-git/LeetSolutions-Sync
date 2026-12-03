@@ -207,6 +207,25 @@
       "Math"
     ]
   },
+  "leetcode::find-if-path-exists-in-graph": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "find-if-path-exists-in-graph",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796278035630
+      }
+    ],
+    "tags": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union Find",
+      "Graph Theory"
+    ]
+  },
   "leetcode::first-unique-character-in-a-string": {
     "difficulty": "Easy",
     "lang": "Python3",
@@ -474,6 +493,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796193728633
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796272923386
       }
     ],
     "tags": [
@@ -761,6 +785,16 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796201405141
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796229147204
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796271897208
       }
     ],
     "tags": [

@@ -4,17 +4,17 @@
   "currentStreak": 2,
   "longestStreak": 6,
   "freezes": 1,
-  "totalPoints": 1780,
-  "totalSolves": 114,
+  "totalPoints": 1790,
+  "totalSolves": 115,
   "totalRecalls": 0,
   "byDifficulty": {
     "Medium": 32,
-    "Easy": 78,
+    "Easy": 79,
     "Hard": 4
   },
   "level": 5,
   "levelName": "Engineer",
-  "activeDays": 37,
+  "activeDays": 38,
   "dailyTargetPoints": 25,
   "achievements": [
     "first-blood",

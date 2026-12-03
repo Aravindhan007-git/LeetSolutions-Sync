@@ -7,8 +7,8 @@
 | Problem ID | `lc-word-break` |
 | Topics | String, Array, Hash Table, Dynamic Programming, Trie, Memoization, Brute Force Search |
 | Solved | 2026-12-02 |
-| Runtime | 5 ms (beats 30.3045%) |
-| Memory | 19.2 MB (beats 57.794%) |
+| Runtime | 5 ms (beats 30.209099999999992%) |
+| Memory | 19.2 MB (beats 57.105500000000006%) |
 
 ## Problem Statement
 
