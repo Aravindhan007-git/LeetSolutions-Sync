@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-04T04:29:54.885Z",
+  "updatedAt": "2026-12-04T06:57:44.629Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 118,
-    "easy": 79,
+    "total": 119,
+    "easy": 80,
     "medium": 35,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 118
+      "leetcode": 119
     },
     "byLang": {
-      "Python3": 108,
+      "Python3": 109,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 59,
+      "Array": 60,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Tree": 1,
@@ -4036,7 +4036,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-minimum-falling-path-sum/lc-minimum-falling-path-sum.py",
+        "problems/lc-minimum-falling-path-sum/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-minimum-size-subarray-sum",
@@ -4811,6 +4817,106 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-next-greater-element-i",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Next Greater Element I",
+      "titleSlug": "next-greater-element-i",
+      "difficulty": "Easy",
+      "topic": "Hash Table",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Stack"
+      ],
+      "canonical": null,
+      "readmeContent": "# [496] Next Greater Element I\n**Difficulty:** Easy  |  **Acceptance:** 77.1%  |  **Likes:** 10460 / **Dislikes:** 1178\n**Tags:** `Array`, `Hash Table`, `Stack`, `Monotonic Stack`\n## Problem\nThe next greater element of some element x in an array is the first greater element that is to the right of x in the same array.\n\nYou are given two distinct 0-indexed integer arrays nums1 and nums2, where nums1 is a subset of nums2.\n\nFor each 0 <= i < nums1.length, find the index j such that nums1[i] == nums2[j] and determine the next greater element of nums2[j] in nums2. If there is no next greater element, then the answer for this query is -1.\n\nReturn an array ans of length nums1.length such that ans[i] is the next greater element as described above.\n\n&nbsp;\nExample 1:\n\nInput: nums1 = [4,1,2], nums2 = [1,3,4,2]\nOutput: [-1,3,-1]\nExplanation: The next greater element for each value of nums1 is as follows:\n- 4 is underlined in nums2 = [1,3,4,2]. There is no next greater element, so the answer is -1.\n- 1 is underlined in nums2 = [1,3,4,2]. The next greater element is 3.\n- 2 is underlined in nums2 = [1,3,4,2]. There is no next greater element, so the answer is -1.\n\nExample 2:\n\nInput: nums1 = [2,4], nums2 = [1,2,3,4]\nOutput: [3,-1]\nExplanation: The next greater element for each value of nums1 is as follows:\n- 2 is underlined in nums2 = [1,2,3,4]. The next greater element is 3.\n- 4 is underlined in nums2 = [1,2,3,4]. There is no next greater element, so the answer is -1.\n\n&nbsp;\nConstraints:\n\n\t1 <= nums1.length <= nums2.length <= 1000\n\t0 <= nums1[i], nums2[i] <= 104\n\tAll integers in nums1 and nums2 are unique.\n\tAll the integers of nums1 also appear in nums2.\n\n&nbsp;\nFollow up: Could you find an O(nums1.length + nums2.length) solution?\n## My Submission\n\n- Runtime: 22 ms (beats 15.1%)\n- Memory: 19.3 MB (beats 41.1%)\n\n## Similar Problems\n\n- [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) — Medium\n- [Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/) — Medium\n- [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) — Medium\n- [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) — Medium\n- [Sum of Total Strength of Wizards](https://leetcode.com/problems/sum-of-total-strength-of-wizards/) — Hard\n",
+      "code": "class Solution:\n    def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:\n        l1 = len(nums1)\n        l2 = len(nums2)\n        res = []\n        i = 0\n        while i<l1:\n            x = nums2.index(nums1[i])\n            f = False\n            for j in range(x,l2):\n                if nums2[j]>nums1[i]:\n                    res.append(nums2[j])\n                    f = True\n                    break\n            if not f:\n                res.append(-1)\n            i+=1\n        return res",
+      "files": [
+        {
+          "path": "problems/lc-next-greater-element-i/lc-next-greater-element-i.py",
+          "content": "class Solution:\n    def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:\n        l1 = len(nums1)\n        l2 = len(nums2)\n        res = []\n        i = 0\n        while i<l1:\n            x = nums2.index(nums1[i])\n            f = False\n            for j in range(x,l2):\n                if nums2[j]>nums1[i]:\n                    res.append(nums2[j])\n                    f = True\n                    break\n            if not f:\n                res.append(-1)\n            i+=1\n        return res"
+        },
+        {
+          "path": "problems/lc-next-greater-element-i/README.md",
+          "content": "# [496] Next Greater Element I\n**Difficulty:** Easy  |  **Acceptance:** 77.1%  |  **Likes:** 10460 / **Dislikes:** 1178\n**Tags:** `Array`, `Hash Table`, `Stack`, `Monotonic Stack`\n## Problem\nThe next greater element of some element x in an array is the first greater element that is to the right of x in the same array.\n\nYou are given two distinct 0-indexed integer arrays nums1 and nums2, where nums1 is a subset of nums2.\n\nFor each 0 <= i < nums1.length, find the index j such that nums1[i] == nums2[j] and determine the next greater element of nums2[j] in nums2. If there is no next greater element, then the answer for this query is -1.\n\nReturn an array ans of length nums1.length such that ans[i] is the next greater element as described above.\n\n&nbsp;\nExample 1:\n\nInput: nums1 = [4,1,2], nums2 = [1,3,4,2]\nOutput: [-1,3,-1]\nExplanation: The next greater element for each value of nums1 is as follows:\n- 4 is underlined in nums2 = [1,3,4,2]. There is no next greater element, so the answer is -1.\n- 1 is underlined in nums2 = [1,3,4,2]. The next greater element is 3.\n- 2 is underlined in nums2 = [1,3,4,2]. There is no next greater element, so the answer is -1.\n\nExample 2:\n\nInput: nums1 = [2,4], nums2 = [1,2,3,4]\nOutput: [3,-1]\nExplanation: The next greater element for each value of nums1 is as follows:\n- 2 is underlined in nums2 = [1,2,3,4]. The next greater element is 3.\n- 4 is underlined in nums2 = [1,2,3,4]. There is no next greater element, so the answer is -1.\n\n&nbsp;\nConstraints:\n\n\t1 <= nums1.length <= nums2.length <= 1000\n\t0 <= nums1[i], nums2[i] <= 104\n\tAll integers in nums1 and nums2 are unique.\n\tAll the integers of nums1 also appear in nums2.\n\n&nbsp;\nFollow up: Could you find an O(nums1.length + nums2.length) solution?\n## My Submission\n\n- Runtime: 22 ms (beats 15.1%)\n- Memory: 19.3 MB (beats 41.1%)\n\n## Similar Problems\n\n- [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) — Medium\n- [Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/) — Medium\n- [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) — Medium\n- [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) — Medium\n- [Sum of Total Strength of Wizards](https://leetcode.com/problems/sum-of-total-strength-of-wizards/) — Hard\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "22 ms",
+      "memory": "19.3 MB",
+      "runtimePct": 15.09300000000001,
+      "memoryPct": 41.094800000000006,
+      "timestamp": 1796367343000,
+      "acRate": 77.07163650419227,
+      "likes": 10460,
+      "dislikes": 1178,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "next-greater-element-ii",
+          "title": "Next Greater Element II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "next-greater-element-iii",
+          "title": "Next Greater Element III",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "daily-temperatures",
+          "title": "Daily Temperatures",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "sum-of-subarray-ranges",
+          "title": "Sum of Subarray Ranges",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "sum-of-total-strength-of-wizards",
+          "title": "Sum of Total Strength of Wizards",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "next-greater-element-iv",
+          "title": "Next Greater Element IV",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "remove-nodes-from-linked-list",
+          "title": "Remove Nodes From Linked List",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+          "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>The <strong>next greater element</strong> of some element <code>x</code> in an array is the <strong>first greater</strong> element that is <strong>to the right</strong> of <code>x</code> in the same array.</p>\n\n<p>You are given two <strong>distinct 0-indexed</strong> integer arrays <code>nums1</code> and <code>nums2</code>, where <code>nums1</code> is a subset of <code>nums2</code>.</p>\n\n<p>For each <code>0 &lt;= i &lt; nums1.length</code>, find the index <code>j</code> such that <code>nums1[i] == nums2[j]</code> and determine the <strong>next greater element</strong> of <code>nums2[j]</code> in <code>nums2</code>. If there is no next greater element, then the answer for this query is <code>-1</code>.</p>\n\n<p>Return <em>an array </em><code>ans</code><em> of length </em><code>nums1.length</code><em> such that </em><code>ans[i]</code><em> is the <strong>next greater element</strong> as described above.</em></p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [4,1,2], nums2 = [1,3,4,2]\n<strong>Output:</strong> [-1,3,-1]\n<strong>Explanation:</strong> The next greater element for each value of nums1 is as follows:\n- 4 is underlined in nums2 = [1,3,<u>4</u>,2]. There is no next greater element, so the answer is -1.\n- 1 is underlined in nums2 = [<u>1</u>,3,4,2]. The next greater element is 3.\n- 2 is underlined in nums2 = [1,3,4,<u>2</u>]. There is no next greater element, so the answer is -1.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums1 = [2,4], nums2 = [1,2,3,4]\n<strong>Output:</strong> [3,-1]\n<strong>Explanation:</strong> The next greater element for each value of nums1 is as follows:\n- 2 is underlined in nums2 = [1,<u>2</u>,3,4]. The next greater element is 3.\n- 4 is underlined in nums2 = [1,2,3,<u>4</u>]. There is no next greater element, so the answer is -1.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums1.length &lt;= nums2.length &lt;= 1000</code></li>\n\t<li><code>0 &lt;= nums1[i], nums2[i] &lt;= 10<sup>4</sup></code></li>\n\t<li>All integers in <code>nums1</code> and <code>nums2</code> are <strong>unique</strong>.</li>\n\t<li>All the integers of <code>nums1</code> also appear in <code>nums2</code>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> Could you find an <code>O(nums1.length + nums2.length)</code> solution?",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/next-greater-element-i/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-number-of-employees-who-met-the-target::2030713756",
@@ -8253,7 +8359,7 @@
       "runtimePct": 100,
       "memoryPct": 88.99250000000002,
       "timestamp": 1796317858000,
-      "acRate": 83.02421047652273,
+      "acRate": 83.02484928498595,
       "likes": 19697,
       "dislikes": 361,
       "similar": [

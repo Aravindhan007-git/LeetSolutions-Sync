@@ -507,6 +507,24 @@
       "Algorithm X"
     ]
   },
+  "leetcode::next-greater-element-i": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "next-greater-element-i",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796367464471
+      }
+    ],
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Stack"
+    ]
+  },
   "leetcode::permutation-in-string": {
     "difficulty": "Medium",
     "lang": "Python3",
@@ -781,6 +799,16 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796353754707
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796358695102
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796364323893
       }
     ],
     "tags": [
