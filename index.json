@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-04T03:44:33.193Z",
+  "updatedAt": "2026-12-04T04:29:54.885Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 117,
+    "total": 118,
     "easy": 79,
-    "medium": 34,
+    "medium": 35,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 117
+      "leetcode": 118
     },
     "byLang": {
-      "Python3": 107,
+      "Python3": 108,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 58,
+      "Array": 59,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Tree": 1,
@@ -1220,7 +1220,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/construct-binary-tree-from-preorder-and-inorder-traversal/leetcode/lc-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+        "problems/construct-binary-tree-from-preorder-and-inorder-traversal/leetcode/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-container-with-most-water::2033744538",
@@ -3973,6 +3979,64 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-minimum-falling-path-sum",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Minimum Falling Path Sum",
+      "titleSlug": "minimum-falling-path-sum",
+      "difficulty": "Medium",
+      "topic": "Dynamic Programming",
+      "tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "canonical": null,
+      "readmeContent": "# [931] Minimum Falling Path Sum\n**Difficulty:** Medium  |  **Acceptance:** 60.8%  |  **Likes:** 7144 / **Dislikes:** 176\n**Tags:** `Array`, `Dynamic Programming`, `Matrix`\n## Problem\nGiven an n x n array of integers matrix, return the minimum sum of any falling path through matrix.\n\nA falling path starts at any element in the first row and chooses the element in the next row that is either directly below or diagonally left/right. Specifically, the next element from position (row, col) will be (row + 1, col - 1), (row + 1, col), or (row + 1, col + 1).\n\n&nbsp;\nExample 1:\n\nInput: matrix = [[2,1,3],[6,5,4],[7,8,9]]\nOutput: 13\nExplanation: There are two falling paths with a minimum sum as shown.\n\nExample 2:\n\nInput: matrix = [[-19,57],[-40,-5]]\nOutput: -59\nExplanation: The falling path with a minimum sum is shown.\n\n&nbsp;\nConstraints:\n\n\tn == matrix.length == matrix[i].length\n\t1 <= n <= 100\n\t-100 <= matrix[i][j] <= 100\n## My Submission\n\n- Runtime: 17 ms (beats 54.1%)\n- Memory: 20.1 MB (beats 46.1%)\n\n## Similar Problems\n\n- [Minimum Falling Path Sum II](https://leetcode.com/problems/minimum-falling-path-sum-ii/) — Hard\n",
+      "code": "class Solution:\n    def minFallingPathSum(self, matrix: list[list[int]]) -> int:\n        r = len(matrix)\n        c = len(matrix[0])\n        dp = [[0]*(c) for _ in range(r)]\n        dp[0] = matrix[0]\n        for i in range(1,r):\n            for j in range(c):\n                x = []\n                if j>0:\n                    x.append(dp[i-1][j-1])\n                x.append(dp[i-1][j])\n                if j<c-1:\n                    x.append(dp[i-1][j+1])\n                dp[i][j] = matrix[i][j]+min(x)\n\n        return min(dp[-1])",
+      "files": [
+        {
+          "path": "problems/lc-minimum-falling-path-sum/lc-minimum-falling-path-sum.py",
+          "content": "class Solution:\n    def minFallingPathSum(self, matrix: list[list[int]]) -> int:\n        r = len(matrix)\n        c = len(matrix[0])\n        dp = [[0]*(c) for _ in range(r)]\n        dp[0] = matrix[0]\n        for i in range(1,r):\n            for j in range(c):\n                x = []\n                if j>0:\n                    x.append(dp[i-1][j-1])\n                x.append(dp[i-1][j])\n                if j<c-1:\n                    x.append(dp[i-1][j+1])\n                dp[i][j] = matrix[i][j]+min(x)\n\n        return min(dp[-1])"
+        },
+        {
+          "path": "problems/lc-minimum-falling-path-sum/README.md",
+          "content": "# [931] Minimum Falling Path Sum\n**Difficulty:** Medium  |  **Acceptance:** 60.8%  |  **Likes:** 7144 / **Dislikes:** 176\n**Tags:** `Array`, `Dynamic Programming`, `Matrix`\n## Problem\nGiven an n x n array of integers matrix, return the minimum sum of any falling path through matrix.\n\nA falling path starts at any element in the first row and chooses the element in the next row that is either directly below or diagonally left/right. Specifically, the next element from position (row, col) will be (row + 1, col - 1), (row + 1, col), or (row + 1, col + 1).\n\n&nbsp;\nExample 1:\n\nInput: matrix = [[2,1,3],[6,5,4],[7,8,9]]\nOutput: 13\nExplanation: There are two falling paths with a minimum sum as shown.\n\nExample 2:\n\nInput: matrix = [[-19,57],[-40,-5]]\nOutput: -59\nExplanation: The falling path with a minimum sum is shown.\n\n&nbsp;\nConstraints:\n\n\tn == matrix.length == matrix[i].length\n\t1 <= n <= 100\n\t-100 <= matrix[i][j] <= 100\n## My Submission\n\n- Runtime: 17 ms (beats 54.1%)\n- Memory: 20.1 MB (beats 46.1%)\n\n## Similar Problems\n\n- [Minimum Falling Path Sum II](https://leetcode.com/problems/minimum-falling-path-sum-ii/) — Hard\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "17 ms",
+      "memory": "20.1 MB",
+      "runtimePct": 54.10799999999998,
+      "memoryPct": 46.07700000000001,
+      "timestamp": 1796358473000,
+      "acRate": 60.787068250236906,
+      "likes": 7144,
+      "dislikes": 176,
+      "similar": [
+        {
+          "difficulty": "Hard",
+          "titleSlug": "minimum-falling-path-sum-ii",
+          "title": "Minimum Falling Path Sum II",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given an <code>n x n</code> array of integers <code>matrix</code>, return <em>the <strong>minimum sum</strong> of any <strong>falling path</strong> through</em> <code>matrix</code>.</p>\n\n<p>A <strong>falling path</strong> starts at any element in the first row and chooses the element in the next row that is either directly below or diagonally left/right. Specifically, the next element from position <code>(row, col)</code> will be <code>(row + 1, col - 1)</code>, <code>(row + 1, col)</code>, or <code>(row + 1, col + 1)</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/11/03/failing1-grid.jpg\" style=\"width: 499px; height: 500px;\" />\n<pre>\n<strong>Input:</strong> matrix = [[2,1,3],[6,5,4],[7,8,9]]\n<strong>Output:</strong> 13\n<strong>Explanation:</strong> There are two falling paths with a minimum sum as shown.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/11/03/failing2-grid.jpg\" style=\"width: 164px; height: 365px;\" />\n<pre>\n<strong>Input:</strong> matrix = [[-19,57],[-40,-5]]\n<strong>Output:</strong> -59\n<strong>Explanation:</strong> The falling path with a minimum sum is shown.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == matrix.length == matrix[i].length</code></li>\n\t<li><code>1 &lt;= n &lt;= 100</code></li>\n\t<li><code>-100 &lt;= matrix[i][j] &lt;= 100</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/minimum-falling-path-sum/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-minimum-size-subarray-sum",

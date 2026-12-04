@@ -409,6 +409,24 @@
       "Two Pointers"
     ]
   },
+  "leetcode::minimum-falling-path-sum": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "minimum-falling-path-sum",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796358594756
+      }
+    ],
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
   "leetcode::minimum-size-subarray-sum": {
     "difficulty": "Medium",
     "lang": "Python3",
