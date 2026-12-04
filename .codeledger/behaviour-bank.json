@@ -140,6 +140,26 @@
       "Complete Knapsack"
     ]
   },
+  "leetcode::construct-binary-tree-from-preorder-and-inorder-traversal": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796355873050
+      }
+    ],
+    "tags": [
+      "Tree",
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Binary Tree"
+    ]
+  },
   "leetcode::count-complete-subarrays-in-an-array": {
     "difficulty": "Medium",
     "lang": "Python3",
@@ -738,6 +758,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796317979644
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796353754707
       }
     ],
     "tags": [

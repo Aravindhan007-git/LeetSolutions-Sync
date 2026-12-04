@@ -8,7 +8,7 @@
 | Topics | Array, Backtracking, Bit Manipulation |
 | Solved | 2026-12-03 |
 | Runtime | 0 ms (beats 100%) |
-| Memory | 19.2 MB (beats 89.21100000000001%) |
+| Memory | 19.2 MB (beats 88.99250000000002%) |
 
 ## Problem Statement
 
