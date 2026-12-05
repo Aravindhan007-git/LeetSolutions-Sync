@@ -194,6 +194,23 @@
       "Database"
     ]
   },
+  "leetcode::daily-temperatures": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "daily-temperatures",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796494609149
+      }
+    ],
+    "tags": [
+      "Array",
+      "Stack"
+    ]
+  },
   "leetcode::delete-node-in-a-linked-list": {
     "difficulty": "Medium",
     "lang": "Python3",

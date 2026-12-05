@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-04T06:57:44.629Z",
+  "updatedAt": "2026-12-05T18:16:49.325Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 119,
+    "total": 120,
     "easy": 80,
-    "medium": 35,
+    "medium": 36,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 119
+      "leetcode": 120
     },
     "byLang": {
-      "Python3": 109,
+      "Python3": 110,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 60,
+      "Array": 61,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Tree": 1,
@@ -1537,6 +1537,88 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-daily-temperatures",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Daily Temperatures",
+      "titleSlug": "daily-temperatures",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "tags": [
+        "Array",
+        "Stack"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 739,
+            "platform": "leetcode",
+            "slug": "daily-temperatures"
+          }
+        ],
+        "canonicalId": "daily-temperatures",
+        "canonicalTitle": "Daily Temperatures",
+        "confirmedBy": "system-init",
+        "difficulty": "medium",
+        "pattern": "monotonic-stack",
+        "tags": [
+          "array"
+        ],
+        "topic": "stack",
+        "voteCount": 96
+      },
+      "readmeContent": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15182 / **Dislikes:** 390\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.5%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n",
+      "code": "class Solution:\n    def dailyTemperatures(self, temperatures: list[int]) -> list[int]:\n        n = len(temperatures)\n        dp = [0]*n\n        stack = []\n        for i in range(n):\n            while stack and temperatures[i] > temperatures[stack[-1]]:\n                v = stack.pop()\n                dp[v] = i-v\n            stack.append(i)\n        return dp\n             ",
+      "files": [
+        {
+          "path": "problems/daily-temperatures/leetcode/lc-daily-temperatures.py",
+          "content": "class Solution:\n    def dailyTemperatures(self, temperatures: list[int]) -> list[int]:\n        n = len(temperatures)\n        dp = [0]*n\n        stack = []\n        for i in range(n):\n            while stack and temperatures[i] > temperatures[stack[-1]]:\n                v = stack.pop()\n                dp[v] = i-v\n            stack.append(i)\n        return dp\n             "
+        },
+        {
+          "path": "problems/daily-temperatures/README.md",
+          "content": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15182 / **Dislikes:** 390\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.5%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "95 ms",
+      "memory": "28.1 MB",
+      "runtimePct": 56.46519999999997,
+      "memoryPct": 73.44220000000001,
+      "timestamp": 1796494487000,
+      "acRate": 69.3630567368782,
+      "likes": 15182,
+      "dislikes": 390,
+      "similar": [
+        {
+          "difficulty": "Easy",
+          "titleSlug": "next-greater-element-i",
+          "title": "Next Greater Element I",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "online-stock-span",
+          "title": "Online Stock Span",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given an array of integers <code>temperatures</code> represents the daily temperatures, return <em>an array</em> <code>answer</code> <em>such that</em> <code>answer[i]</code> <em>is the number of days you have to wait after the</em> <code>i<sup>th</sup></code> <em>day to get a warmer temperature</em>. If there is no future day for which this is possible, keep <code>answer[i] == 0</code> instead.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> temperatures = [73,74,75,71,69,72,76,73]\n<strong>Output:</strong> [1,1,4,2,1,1,0,0]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> temperatures = [30,40,50,60]\n<strong>Output:</strong> [1,1,1,0]\n</pre><p><strong class=\"example\">Example 3:</strong></p>\n<pre><strong>Input:</strong> temperatures = [30,60,90]\n<strong>Output:</strong> [1,1,0]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;=&nbsp;temperatures.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>30 &lt;=&nbsp;temperatures[i] &lt;= 100</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/daily-temperatures/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-delete-node-in-a-linked-list",
@@ -4916,7 +4998,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-next-greater-element-i/lc-next-greater-element-i.py",
+        "problems/lc-next-greater-element-i/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-number-of-employees-who-met-the-target::2030713756",
