@@ -8,7 +8,7 @@
 | Topics | Array, Binary Search |
 | Solved | 2026-12-06 |
 | Runtime | 0 ms (beats 100%) |
-| Memory | 19.8 MB (beats 49.3615%) |
+| Memory | 19.7 MB (beats 92.9862%) |
 
 ## Problem Statement
 
@@ -54,9 +54,7 @@ class Solution:
         i = 0
         f = False
         while i < n:
-            if nums[i] == target:
-                return i
-            elif nums[i] > target:
+            if nums[i] == target or nums[i] > target:
                 return i
             i+=1
         return i

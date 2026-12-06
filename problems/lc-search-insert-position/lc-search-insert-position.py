@@ -4,9 +4,7 @@ class Solution:
         i = 0
         f = False
         while i < n:
-            if nums[i] == target:
-                return i
-            elif nums[i] > target:
+            if nums[i] == target or nums[i] > target:
                 return i
             i+=1
         return i
