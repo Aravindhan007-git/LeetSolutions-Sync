@@ -7,8 +7,8 @@
 | Problem ID | `lc-daily-temperatures` |
 | Topics | Array, Stack |
 | Solved | 2026-12-05 |
-| Runtime | 95 ms (beats 56.46519999999997%) |
-| Memory | 28.1 MB (beats 73.44220000000001%) |
+| Runtime | 95 ms (beats 56.26630000000002%) |
+| Memory | 28.1 MB (beats 73.4099%) |
 
 ## Problem Statement
 

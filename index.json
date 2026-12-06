@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T18:16:49.325Z",
+  "updatedAt": "2026-12-06T16:38:57.162Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 120,
+    "total": 121,
     "easy": 80,
-    "medium": 36,
+    "medium": 37,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 120
+      "leetcode": 121
     },
     "byLang": {
-      "Python3": 110,
+      "Python3": 111,
       "MySQL": 1,
       "C": 9
     },
@@ -26,7 +26,7 @@
       "Hash Table": 5,
       "Depth-First Search": 1,
       "Two Pointers": 10,
-      "String": 11,
+      "String": 12,
       "Backtracking": 1,
       "Grid": 1
     }
@@ -1570,7 +1570,7 @@
         "topic": "stack",
         "voteCount": 96
       },
-      "readmeContent": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15182 / **Dislikes:** 390\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.5%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n",
+      "readmeContent": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15184 / **Dislikes:** 391\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.3%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n",
       "code": "class Solution:\n    def dailyTemperatures(self, temperatures: list[int]) -> list[int]:\n        n = len(temperatures)\n        dp = [0]*n\n        stack = []\n        for i in range(n):\n            while stack and temperatures[i] > temperatures[stack[-1]]:\n                v = stack.pop()\n                dp[v] = i-v\n            stack.append(i)\n        return dp\n             ",
       "files": [
         {
@@ -1579,7 +1579,7 @@
         },
         {
           "path": "problems/daily-temperatures/README.md",
-          "content": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15182 / **Dislikes:** 390\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.5%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n"
+          "content": "# [739] Daily Temperatures\n**Difficulty:** Medium  |  **Acceptance:** 69.4%  |  **Likes:** 15184 / **Dislikes:** 391\n**Tags:** `Array`, `Stack`, `Monotonic Stack`\n## Problem\nGiven an array of integers temperatures represents the daily temperatures, return an array answer such that answer[i] is the number of days you have to wait after the ith day to get a warmer temperature. If there is no future day for which this is possible, keep answer[i] == 0 instead.\n\n&nbsp;\nExample 1:\nInput: temperatures = [73,74,75,71,69,72,76,73]\nOutput: [1,1,4,2,1,1,0,0]\nExample 2:\nInput: temperatures = [30,40,50,60]\nOutput: [1,1,1,0]\nExample 3:\nInput: temperatures = [30,60,90]\nOutput: [1,1,0]\n\n&nbsp;\nConstraints:\n\n\t1 <=&nbsp;temperatures.length <= 105\n\t30 <=&nbsp;temperatures[i] <= 100\n## My Submission\n\n- Runtime: 95 ms (beats 56.3%)\n- Memory: 28.1 MB (beats 73.4%)\n\n## Similar Problems\n\n- [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) — Easy\n- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) — Medium\n"
         }
       ],
       "lang": {
@@ -1589,12 +1589,12 @@
       },
       "runtime": "95 ms",
       "memory": "28.1 MB",
-      "runtimePct": 56.46519999999997,
-      "memoryPct": 73.44220000000001,
+      "runtimePct": 56.26630000000002,
+      "memoryPct": 73.4099,
       "timestamp": 1796494487000,
-      "acRate": 69.3630567368782,
-      "likes": 15182,
-      "dislikes": 390,
+      "acRate": 69.36501822782543,
+      "likes": 15184,
+      "dislikes": 391,
       "similar": [
         {
           "difficulty": "Easy",
@@ -1618,7 +1618,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/daily-temperatures/leetcode/lc-daily-temperatures.py",
+        "problems/daily-temperatures/leetcode/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-delete-node-in-a-linked-list",
@@ -3225,6 +3231,126 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-longest-substring-without-repeating-characters",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Longest Substring Without Repeating Characters",
+      "titleSlug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "topic": "Sliding Window",
+      "tags": [
+        "String",
+        "Hash Table",
+        "Sliding Window"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 3,
+            "platform": "leetcode",
+            "slug": "longest-substring-without-repeating-characters"
+          }
+        ],
+        "canonicalId": "longest-substring-without-repeating-characters",
+        "canonicalTitle": "Longest Substring Without Repeating Characters",
+        "confirmedBy": "system-init",
+        "difficulty": "medium",
+        "pattern": "sliding-window",
+        "tags": [
+          "string",
+          "hash-table"
+        ],
+        "topic": "sliding-window",
+        "voteCount": 97
+      },
+      "readmeContent": "# [3] Longest Substring Without Repeating Characters\n**Difficulty:** Medium  |  **Acceptance:** 40.2%  |  **Likes:** 46240 / **Dislikes:** 2269\n**Tags:** `Hash Table`, `String`, `Sliding Window`\n## Problem\nGiven a string s, find the length of the longest substring without duplicate characters.\n\n&nbsp;\nExample 1:\n\nInput: s = \"abcabcbb\"\nOutput: 3\nExplanation: The answer is \"abc\", with the length of 3. Note that \"bca\" and \"cab\" are also correct answers.\n\nExample 2:\n\nInput: s = \"bbbbb\"\nOutput: 1\nExplanation: The answer is \"b\", with the length of 1.\n\nExample 3:\n\nInput: s = \"pwwkew\"\nOutput: 3\nExplanation: The answer is \"wke\", with the length of 3.\nNotice that the answer must be a substring, \"pwke\" is a subsequence and not a substring.\n\n&nbsp;\nConstraints:\n\n\t0 <= s.length <= 105\n\ts consists of English letters, digits, symbols and spaces.\n## My Submission\n\n- Runtime: 433 ms (beats 11.7%)\n- Memory: 21.5 MB (beats 10.6%)\n\n## Similar Problems\n\n- [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) — Hard\n- [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) — Medium\n- [Minimum Consecutive Cards to Pick Up](https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/) — Medium\n- [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/) — Medium\n- [Optimal Partition of String](https://leetcode.com/problems/optimal-partition-of-string/) — Medium\n",
+      "code": "class Solution:\n    def lengthOfLongestSubstring(self, s: str) -> int:\n        n = len(s)\n        if not s:\n            return 0\n        l = []\n        c = 0\n        ma = 0\n        s = list(s)\n        \n        dp = [0] * n\n        dp[0] = 1\n        l.append(s[0])\n        for i in range(1,n):\n            if s[i] not in l:\n                dp[i] = dp[i-1]+1\n                l.append(s[i])\n            else:\n                while s[i] in l:\n                    l.pop(0)\n                l.append(s[i])\n                dp[i] = len(l)\n\n        return max(dp)",
+      "files": [
+        {
+          "path": "problems/longest-substring-without-repeating-characters/leetcode/lc-longest-substring-without-repeating-characters.py",
+          "content": "class Solution:\n    def lengthOfLongestSubstring(self, s: str) -> int:\n        n = len(s)\n        if not s:\n            return 0\n        l = []\n        c = 0\n        ma = 0\n        s = list(s)\n        \n        dp = [0] * n\n        dp[0] = 1\n        l.append(s[0])\n        for i in range(1,n):\n            if s[i] not in l:\n                dp[i] = dp[i-1]+1\n                l.append(s[i])\n            else:\n                while s[i] in l:\n                    l.pop(0)\n                l.append(s[i])\n                dp[i] = len(l)\n\n        return max(dp)"
+        },
+        {
+          "path": "problems/longest-substring-without-repeating-characters/README.md",
+          "content": "# [3] Longest Substring Without Repeating Characters\n**Difficulty:** Medium  |  **Acceptance:** 40.2%  |  **Likes:** 46240 / **Dislikes:** 2269\n**Tags:** `Hash Table`, `String`, `Sliding Window`\n## Problem\nGiven a string s, find the length of the longest substring without duplicate characters.\n\n&nbsp;\nExample 1:\n\nInput: s = \"abcabcbb\"\nOutput: 3\nExplanation: The answer is \"abc\", with the length of 3. Note that \"bca\" and \"cab\" are also correct answers.\n\nExample 2:\n\nInput: s = \"bbbbb\"\nOutput: 1\nExplanation: The answer is \"b\", with the length of 1.\n\nExample 3:\n\nInput: s = \"pwwkew\"\nOutput: 3\nExplanation: The answer is \"wke\", with the length of 3.\nNotice that the answer must be a substring, \"pwke\" is a subsequence and not a substring.\n\n&nbsp;\nConstraints:\n\n\t0 <= s.length <= 105\n\ts consists of English letters, digits, symbols and spaces.\n## My Submission\n\n- Runtime: 433 ms (beats 11.7%)\n- Memory: 21.5 MB (beats 10.6%)\n\n## Similar Problems\n\n- [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) — Hard\n- [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) — Medium\n- [Minimum Consecutive Cards to Pick Up](https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/) — Medium\n- [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/) — Medium\n- [Optimal Partition of String](https://leetcode.com/problems/optimal-partition-of-string/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "433 ms",
+      "memory": "21.5 MB",
+      "runtimePct": 11.740700000000112,
+      "memoryPct": 10.5883,
+      "timestamp": 1796575013000,
+      "acRate": 40.20428021358168,
+      "likes": 46240,
+      "dislikes": 2269,
+      "similar": [
+        {
+          "difficulty": "Hard",
+          "titleSlug": "subarrays-with-k-different-integers",
+          "title": "Subarrays with K Different Integers",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "maximum-erasure-value",
+          "title": "Maximum Erasure Value",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "minimum-consecutive-cards-to-pick-up",
+          "title": "Minimum Consecutive Cards to Pick Up",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "longest-nice-subarray",
+          "title": "Longest Nice Subarray",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "optimal-partition-of-string",
+          "title": "Optimal Partition of String",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "count-complete-subarrays-in-an-array",
+          "title": "Count Complete Subarrays in an Array",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "find-longest-special-substring-that-occurs-thrice-ii",
+          "title": "Find Longest Special Substring That Occurs Thrice II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "find-longest-special-substring-that-occurs-thrice-i",
+          "title": "Find Longest Special Substring That Occurs Thrice I",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a string <code>s</code>, find the length of the <strong>longest</strong> <span data-keyword=\"substring-nonempty\"><strong>substring</strong></span> without duplicate characters.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;abcabcbb&quot;\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> The answer is &quot;abc&quot;, with the length of 3. Note that <code>&quot;bca&quot;</code> and <code>&quot;cab&quot;</code> are also correct answers.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;bbbbb&quot;\n<strong>Output:</strong> 1\n<strong>Explanation:</strong> The answer is &quot;b&quot;, with the length of 1.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;pwwkew&quot;\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> The answer is &quot;wke&quot;, with the length of 3.\nNotice that the answer must be a substring, &quot;pwke&quot; is a subsequence and not a substring.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= s.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>s</code> consists of English letters, digits, symbols and spaces.</li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-majority-element::2040643153",

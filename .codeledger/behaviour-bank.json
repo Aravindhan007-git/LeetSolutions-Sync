@@ -204,6 +204,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796494609149
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796572013670
       }
     ],
     "tags": [
@@ -380,6 +385,24 @@
       "Hash Table",
       "Two Pointers",
       "Floyd's Cycle Finding Algorithm"
+    ]
+  },
+  "leetcode::longest-substring-without-repeating-characters": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "longest-substring-without-repeating-characters",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796575137018
+      }
+    ],
+    "tags": [
+      "String",
+      "Hash Table",
+      "Sliding Window"
     ]
   },
   "leetcode::maximum-average-subarray-i": {
