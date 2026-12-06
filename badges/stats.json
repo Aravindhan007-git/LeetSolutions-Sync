@@ -4,12 +4,12 @@
   "currentStreak": 6,
   "longestStreak": 6,
   "freezes": 2,
-  "totalPoints": 1925,
-  "totalSolves": 121,
+  "totalPoints": 1935,
+  "totalSolves": 122,
   "totalRecalls": 0,
   "byDifficulty": {
     "Medium": 37,
-    "Easy": 80,
+    "Easy": 81,
     "Hard": 4
   },
   "level": 5,

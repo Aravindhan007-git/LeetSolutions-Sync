@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-06T16:38:57.162Z",
+  "updatedAt": "2026-12-06T16:53:02.713Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 121,
-    "easy": 80,
+    "total": 122,
+    "easy": 81,
     "medium": 37,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 121
+      "leetcode": 122
     },
     "byLang": {
-      "Python3": 111,
+      "Python3": 112,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 61,
+      "Array": 62,
       "Stack": 3,
       "Dynamic Programming": 4,
       "Tree": 1,
@@ -3288,7 +3288,7 @@
       "runtimePct": 11.740700000000112,
       "memoryPct": 10.5883,
       "timestamp": 1796575013000,
-      "acRate": 40.20428021358168,
+      "acRate": 40.204283944821654,
       "likes": 46240,
       "dislikes": 2269,
       "similar": [
@@ -3350,7 +3350,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/longest-substring-without-repeating-characters/leetcode/lc-longest-substring-without-repeating-characters.py",
+        "problems/longest-substring-without-repeating-characters/leetcode/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-majority-element::2040643153",
@@ -7816,6 +7822,69 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-search-insert-position",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Search Insert Position",
+      "titleSlug": "search-insert-position",
+      "difficulty": "Easy",
+      "topic": "Binary Search",
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "canonical": null,
+      "readmeContent": "# [35] Search Insert Position\n**Difficulty:** Easy  |  **Acceptance:** 52.7%  |  **Likes:** 19451 / **Dislikes:** 937\n**Tags:** `Array`, `Binary Search`\n## Problem\nGiven a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.\n\nYou must&nbsp;write an algorithm with&nbsp;O(log n) runtime complexity.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,3,5,6], target = 5\nOutput: 2\n\nExample 2:\n\nInput: nums = [1,3,5,6], target = 2\nOutput: 1\n\nExample 3:\n\nInput: nums = [1,3,5,6], target = 7\nOutput: 4\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 104\n\t-104 <= nums[i] <= 104\n\tnums contains distinct values sorted in ascending order.\n\t-104 <= target <= 104\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.8 MB (beats 49.4%)\n\n## Similar Problems\n\n- [First Bad Version](https://leetcode.com/problems/first-bad-version/) — Easy\n- [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) — Easy\n",
+      "code": "class Solution:\n    def searchInsert(self, nums: list[int], target: int) -> int:\n        n = len(nums)\n        i = 0\n        f = False\n        while i < n:\n            if nums[i] == target:\n                return i\n            elif nums[i] > target:\n                return i\n            i+=1\n        return i",
+      "files": [
+        {
+          "path": "problems/lc-search-insert-position/lc-search-insert-position.py",
+          "content": "class Solution:\n    def searchInsert(self, nums: list[int], target: int) -> int:\n        n = len(nums)\n        i = 0\n        f = False\n        while i < n:\n            if nums[i] == target:\n                return i\n            elif nums[i] > target:\n                return i\n            i+=1\n        return i"
+        },
+        {
+          "path": "problems/lc-search-insert-position/README.md",
+          "content": "# [35] Search Insert Position\n**Difficulty:** Easy  |  **Acceptance:** 52.7%  |  **Likes:** 19451 / **Dislikes:** 937\n**Tags:** `Array`, `Binary Search`\n## Problem\nGiven a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.\n\nYou must&nbsp;write an algorithm with&nbsp;O(log n) runtime complexity.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,3,5,6], target = 5\nOutput: 2\n\nExample 2:\n\nInput: nums = [1,3,5,6], target = 2\nOutput: 1\n\nExample 3:\n\nInput: nums = [1,3,5,6], target = 7\nOutput: 4\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 104\n\t-104 <= nums[i] <= 104\n\tnums contains distinct values sorted in ascending order.\n\t-104 <= target <= 104\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.8 MB (beats 49.4%)\n\n## Similar Problems\n\n- [First Bad Version](https://leetcode.com/problems/first-bad-version/) — Easy\n- [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) — Easy\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.8 MB",
+      "runtimePct": 100,
+      "memoryPct": 49.3615,
+      "timestamp": 1796575859000,
+      "acRate": 52.687988260073126,
+      "likes": 19451,
+      "dislikes": 937,
+      "similar": [
+        {
+          "difficulty": "Easy",
+          "titleSlug": "first-bad-version",
+          "title": "First Bad Version",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "minimum-operations-to-exceed-threshold-value-i",
+          "title": "Minimum Operations to Exceed Threshold Value I",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.</p>\n\n<p>You must&nbsp;write an algorithm with&nbsp;<code>O(log n)</code> runtime complexity.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,5,6], target = 5\n<strong>Output:</strong> 2\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,5,6], target = 2\n<strong>Output:</strong> 1\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,5,6], target = 7\n<strong>Output:</strong> 4\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>\n\t<li><code>nums</code> contains <strong>distinct</strong> values sorted in <strong>ascending</strong> order.</li>\n\t<li><code>-10<sup>4</sup> &lt;= target &lt;= 10<sup>4</sup></code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/search-insert-position/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-shortest-distance-to-a-character::2044005853",

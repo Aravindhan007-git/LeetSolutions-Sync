@@ -397,6 +397,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796575137018
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796575206530
       }
     ],
     "tags": [
@@ -749,6 +754,23 @@
       "Array",
       "Binary Search",
       "Matrix"
+    ]
+  },
+  "leetcode::search-insert-position": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "search-insert-position",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796575982597
+      }
+    ],
+    "tags": [
+      "Array",
+      "Binary Search"
     ]
   },
   "leetcode::single-number": {
