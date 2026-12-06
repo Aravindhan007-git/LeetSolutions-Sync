@@ -8,7 +8,7 @@
 | Topics | Array, Binary Search |
 | Solved | 2026-12-06 |
 | Runtime | 0 ms (beats 100%) |
-| Memory | 19.7 MB (beats 92.9862%) |
+| Memory | 19.9 MB (beats 18.4986%) |
 
 ## Problem Statement
 
@@ -52,7 +52,6 @@ class Solution:
     def searchInsert(self, nums: list[int], target: int) -> int:
         n = len(nums)
         i = 0
-        f = False
         while i < n:
             if nums[i] == target or nums[i] > target:
                 return i
