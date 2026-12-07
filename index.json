@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T04:27:28.810Z",
+  "updatedAt": "2026-12-07T10:57:16.746Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 123,
+    "total": 124,
     "easy": 81,
-    "medium": 38,
+    "medium": 39,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 123
+      "leetcode": 124
     },
     "byLang": {
-      "Python3": 113,
+      "Python3": 114,
       "MySQL": 1,
       "C": 9
     },
@@ -22,7 +22,7 @@
       "Dynamic Programming": 4,
       "Tree": 1,
       "Database": 1,
-      "Linked List": 11,
+      "Linked List": 12,
       "Hash Table": 5,
       "Depth-First Search": 1,
       "Two Pointers": 10,
@@ -5451,7 +5451,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-palindrome-partitioning/lc-palindrome-partitioning.py",
+        "problems/lc-palindrome-partitioning/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-permutation-in-string",
@@ -8379,6 +8385,78 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-sort-list",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Sort List",
+      "titleSlug": "sort-list",
+      "difficulty": "Medium",
+      "topic": "Divide and Conquer",
+      "tags": [
+        "Linked List",
+        "Two Pointers",
+        "Divide and Conquer",
+        "Sorting",
+        "Merge Sort"
+      ],
+      "canonical": null,
+      "readmeContent": "# [148] Sort List\n**Difficulty:** Medium  |  **Acceptance:** 65.8%  |  **Likes:** 13355 / **Dislikes:** 425\n**Tags:** `Linked List`, `Two Pointers`, `Divide and Conquer`, `Sorting`, `Merge Sort`\n## Problem\nGiven the head of a linked list, return the list after sorting it in ascending order.\n\n&nbsp;\nExample 1:\n\nInput: head = [4,2,1,3]\nOutput: [1,2,3,4]\n\nExample 2:\n\nInput: head = [-1,5,3,4,0]\nOutput: [-1,0,3,4,5]\n\nExample 3:\n\nInput: head = []\nOutput: []\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the list is in the range [0, 5 * 104].\n\t-105 <= Node.val <= 105\n\n&nbsp;\nFollow up: Can you sort the linked list in O(n logn) time and O(1) memory (i.e. constant space)?\n## My Submission\n\n- Runtime: 27 ms (beats 93.3%)\n- Memory: 40.6 MB (beats 86.1%)\n\n## Similar Problems\n\n- [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — Easy\n- [Sort Colors](https://leetcode.com/problems/sort-colors/) — Medium\n- [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) — Medium\n",
+      "code": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def sortList(self, head: ListNode | None) -> ListNode | None:\n        temp = head\n        res = []\n        while temp:\n            res.append(temp.val)\n            temp = temp.next\n        h = None\n        res = sorted(res)\n        \n        i = 0\n        temp = head\n        while temp:\n            temp.val = res[i]\n            i+=1\n            temp = temp.next\n        return head",
+      "files": [
+        {
+          "path": "problems/lc-sort-list/lc-sort-list.py",
+          "content": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def sortList(self, head: ListNode | None) -> ListNode | None:\n        temp = head\n        res = []\n        while temp:\n            res.append(temp.val)\n            temp = temp.next\n        h = None\n        res = sorted(res)\n        \n        i = 0\n        temp = head\n        while temp:\n            temp.val = res[i]\n            i+=1\n            temp = temp.next\n        return head"
+        },
+        {
+          "path": "problems/lc-sort-list/README.md",
+          "content": "# [148] Sort List\n**Difficulty:** Medium  |  **Acceptance:** 65.8%  |  **Likes:** 13355 / **Dislikes:** 425\n**Tags:** `Linked List`, `Two Pointers`, `Divide and Conquer`, `Sorting`, `Merge Sort`\n## Problem\nGiven the head of a linked list, return the list after sorting it in ascending order.\n\n&nbsp;\nExample 1:\n\nInput: head = [4,2,1,3]\nOutput: [1,2,3,4]\n\nExample 2:\n\nInput: head = [-1,5,3,4,0]\nOutput: [-1,0,3,4,5]\n\nExample 3:\n\nInput: head = []\nOutput: []\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the list is in the range [0, 5 * 104].\n\t-105 <= Node.val <= 105\n\n&nbsp;\nFollow up: Can you sort the linked list in O(n logn) time and O(1) memory (i.e. constant space)?\n## My Submission\n\n- Runtime: 27 ms (beats 93.3%)\n- Memory: 40.6 MB (beats 86.1%)\n\n## Similar Problems\n\n- [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — Easy\n- [Sort Colors](https://leetcode.com/problems/sort-colors/) — Medium\n- [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "27 ms",
+      "memory": "40.6 MB",
+      "runtimePct": 93.26229999999998,
+      "memoryPct": 86.12830000000001,
+      "timestamp": 1796640914000,
+      "acRate": 65.75480588057034,
+      "likes": 13355,
+      "dislikes": 425,
+      "similar": [
+        {
+          "difficulty": "Easy",
+          "titleSlug": "merge-two-sorted-lists",
+          "title": "Merge Two Sorted Lists",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "sort-colors",
+          "title": "Sort Colors",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "insertion-sort-list",
+          "title": "Insertion Sort List",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given the <code>head</code> of a linked list, return <em>the list after sorting it in <strong>ascending order</strong></em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/09/14/sort_list_1.jpg\" style=\"width: 450px; height: 194px;\" />\n<pre>\n<strong>Input:</strong> head = [4,2,1,3]\n<strong>Output:</strong> [1,2,3,4]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/09/14/sort_list_2.jpg\" style=\"width: 550px; height: 184px;\" />\n<pre>\n<strong>Input:</strong> head = [-1,5,3,4,0]\n<strong>Output:</strong> [-1,0,3,4,5]\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> head = []\n<strong>Output:</strong> []\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li>The number of nodes in the list is in the range <code>[0, 5 * 10<sup>4</sup>]</code>.</li>\n\t<li><code>-10<sup>5</sup> &lt;= Node.val &lt;= 10<sup>5</sup></code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Can you sort the linked list in <code>O(n logn)</code> time and <code>O(1)</code> memory (i.e. constant space)?</p>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/sort-list/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-spiral-matrix",

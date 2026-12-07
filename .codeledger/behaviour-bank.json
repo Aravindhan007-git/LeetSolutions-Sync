@@ -818,6 +818,26 @@
       "Bit Manipulation"
     ]
   },
+  "leetcode::sort-list": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "sort-list",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796641036646
+      }
+    ],
+    "tags": [
+      "Linked List",
+      "Two Pointers",
+      "Divide and Conquer",
+      "Sorting",
+      "Merge Sort"
+    ]
+  },
   "leetcode::spiral-matrix": {
     "difficulty": "Medium",
     "lang": "Python3",
