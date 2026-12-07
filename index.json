@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T16:54:19.647Z",
+  "updatedAt": "2026-12-07T04:27:28.810Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 122,
+    "total": 123,
     "easy": 81,
-    "medium": 37,
+    "medium": 38,
     "hard": 4,
     "unknownDifficulty": 0,
     "byPlatform": {
-      "leetcode": 122
+      "leetcode": 123
     },
     "byLang": {
-      "Python3": 112,
+      "Python3": 113,
       "MySQL": 1,
       "C": 9
     },
@@ -26,7 +26,7 @@
       "Hash Table": 5,
       "Depth-First Search": 1,
       "Two Pointers": 10,
-      "String": 12,
+      "String": 13,
       "Backtracking": 1,
       "Grid": 1
     }
@@ -5382,6 +5382,76 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-palindrome-partitioning",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Palindrome Partitioning",
+      "titleSlug": "palindrome-partitioning",
+      "difficulty": "Medium",
+      "topic": "Dynamic Programming",
+      "tags": [
+        "String",
+        "Dynamic Programming",
+        "Backtracking"
+      ],
+      "canonical": null,
+      "readmeContent": "# [131] Palindrome Partitioning\n**Difficulty:** Medium  |  **Acceptance:** 74.9%  |  **Likes:** 14638 / **Dislikes:** 588\n**Tags:** `String`, `Dynamic Programming`, `Backtracking`\n## Problem\nGiven a string s, partition s such that every substring of the partition is a palindrome. Return all possible palindrome partitioning of s.\n\n&nbsp;\nExample 1:\nInput: s = \"aab\"\nOutput: [[\"a\",\"a\",\"b\"],[\"aa\",\"b\"]]\nExample 2:\nInput: s = \"a\"\nOutput: [[\"a\"]]\n\n&nbsp;\nConstraints:\n\n\t1 <= s.length <= 16\n\ts contains only lowercase English letters.\n## My Submission\n\n- Runtime: 49 ms (beats 30.9%)\n- Memory: 33.5 MB (beats 74.9%)\n\n## Similar Problems\n\n- [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) — Hard\n- [Palindrome Partitioning IV](https://leetcode.com/problems/palindrome-partitioning-iv/) — Hard\n- [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) — Hard\n",
+      "code": "class Solution:\n    def partition(self, s: str) -> list[list[str]]:\n        res = []\n        def bt(i,path):\n            if i == len(s):\n                res.append(path[:])\n                return\n            for j in range(i+1,len(s)+1):\n                x = s[i:j]\n                if x == x[::-1]:\n                    path.append(x)\n                    bt(j,path)\n                    path.pop()\n\n        bt(0,[])\n        return res",
+      "files": [
+        {
+          "path": "problems/lc-palindrome-partitioning/lc-palindrome-partitioning.py",
+          "content": "class Solution:\n    def partition(self, s: str) -> list[list[str]]:\n        res = []\n        def bt(i,path):\n            if i == len(s):\n                res.append(path[:])\n                return\n            for j in range(i+1,len(s)+1):\n                x = s[i:j]\n                if x == x[::-1]:\n                    path.append(x)\n                    bt(j,path)\n                    path.pop()\n\n        bt(0,[])\n        return res"
+        },
+        {
+          "path": "problems/lc-palindrome-partitioning/README.md",
+          "content": "# [131] Palindrome Partitioning\n**Difficulty:** Medium  |  **Acceptance:** 74.9%  |  **Likes:** 14638 / **Dislikes:** 588\n**Tags:** `String`, `Dynamic Programming`, `Backtracking`\n## Problem\nGiven a string s, partition s such that every substring of the partition is a palindrome. Return all possible palindrome partitioning of s.\n\n&nbsp;\nExample 1:\nInput: s = \"aab\"\nOutput: [[\"a\",\"a\",\"b\"],[\"aa\",\"b\"]]\nExample 2:\nInput: s = \"a\"\nOutput: [[\"a\"]]\n\n&nbsp;\nConstraints:\n\n\t1 <= s.length <= 16\n\ts contains only lowercase English letters.\n## My Submission\n\n- Runtime: 49 ms (beats 30.9%)\n- Memory: 33.5 MB (beats 74.9%)\n\n## Similar Problems\n\n- [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) — Hard\n- [Palindrome Partitioning IV](https://leetcode.com/problems/palindrome-partitioning-iv/) — Hard\n- [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) — Hard\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "49 ms",
+      "memory": "33.5 MB",
+      "runtimePct": 30.916899999999924,
+      "memoryPct": 74.92280000000004,
+      "timestamp": 1796617526000,
+      "acRate": 74.94575369969675,
+      "likes": 14638,
+      "dislikes": 588,
+      "similar": [
+        {
+          "difficulty": "Hard",
+          "titleSlug": "palindrome-partitioning-ii",
+          "title": "Palindrome Partitioning II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "palindrome-partitioning-iv",
+          "title": "Palindrome Partitioning IV",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "maximum-number-of-non-overlapping-palindrome-substrings",
+          "title": "Maximum Number of Non-overlapping Palindrome Substrings",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a string <code>s</code>, partition <code>s</code> such that every <span data-keyword=\"substring-nonempty\">substring</span> of the partition is a <span data-keyword=\"palindrome-string\"><strong>palindrome</strong></span>. Return <em>all possible palindrome partitioning of </em><code>s</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> s = \"aab\"\n<strong>Output:</strong> [[\"a\",\"a\",\"b\"],[\"aa\",\"b\"]]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> s = \"a\"\n<strong>Output:</strong> [[\"a\"]]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 16</code></li>\n\t<li><code>s</code> contains only lowercase English letters.</li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/palindrome-partitioning/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-permutation-in-string",
