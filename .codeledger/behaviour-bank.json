@@ -441,6 +441,24 @@
       "Sliding Window"
     ]
   },
+  "leetcode::maximum-subarray": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "maximum-subarray",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796749377887
+      }
+    ],
+    "tags": [
+      "Array",
+      "Divide and Conquer",
+      "Dynamic Programming"
+    ]
+  },
   "leetcode::middle-of-the-linked-list": {
     "difficulty": "Easy",
     "lang": "C",
