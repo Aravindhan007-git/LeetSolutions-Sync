@@ -1016,6 +1016,24 @@
       "Combinatorics"
     ]
   },
+  "leetcode::unique-paths-ii": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "unique-paths-ii",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796786910402
+      }
+    ],
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
   "leetcode::valid-parentheses": {
     "difficulty": "Easy",
     "lang": "Python3",

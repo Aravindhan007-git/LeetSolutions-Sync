@@ -3,12 +3,12 @@
   "asOf": "2026-12-09",
   "currentStreak": 9,
   "longestStreak": 9,
-  "freezes": 3,
-  "totalPoints": 2045,
-  "totalSolves": 127,
+  "freezes": 4,
+  "totalPoints": 2070,
+  "totalSolves": 128,
   "totalRecalls": 0,
   "byDifficulty": {
-    "Medium": 41,
+    "Medium": 42,
     "Easy": 81,
     "Hard": 4,
     "Unknown": 1
