@@ -451,6 +451,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796749377887
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796749808803
       }
     ],
     "tags": [
@@ -991,6 +996,24 @@
     "tags": [
       "Array",
       "Counting"
+    ]
+  },
+  "leetcode::unique-paths": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "unique-paths",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796786590647
+      }
+    ],
+    "tags": [
+      "Dynamic Programming",
+      "Math",
+      "Combinatorics"
     ]
   },
   "leetcode::valid-parentheses": {
