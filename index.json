@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:34:49.521Z",
+  "updatedAt": "2026-12-10T17:38:21.863Z",
   "layoutVersion": 3,
   "stats": {
     "total": 130,
@@ -1980,16 +1980,16 @@
         "Hash Table"
       ],
       "canonical": null,
-      "readmeContent": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 92 ms (beats 5.3%)\n- Memory: 37.3 MB (beats 10.9%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n",
-      "code": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        nums.sort()\n        n = len(nums)\n        s = {num:0 for num in range(1,n+1)}\n        for v in nums:\n            s[v]+=1\n        res = []\n        for v in s:\n            if s.get(v,0) == 0:\n                res.append(v)\n        return res\n",
+      "readmeContent": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 12 ms (beats 99.9%)\n- Memory: 31.2 MB (beats 28.3%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n",
+      "code": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        n = len(nums)\n        app = [False]*(n+1)\n        for num in nums:\n            app[num] = True\n\n        res = []\n\n        for i in range(1,n+1):\n            if not app[i]:\n                res.append(i)\n\n        return res",
       "files": [
         {
           "path": "problems/lc-find-all-numbers-disappeared-in-an-array/lc-find-all-numbers-disappeared-in-an-array.py",
-          "content": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        nums.sort()\n        n = len(nums)\n        s = {num:0 for num in range(1,n+1)}\n        for v in nums:\n            s[v]+=1\n        res = []\n        for v in s:\n            if s.get(v,0) == 0:\n                res.append(v)\n        return res\n"
+          "content": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        n = len(nums)\n        app = [False]*(n+1)\n        for num in nums:\n            app[num] = True\n\n        res = []\n\n        for i in range(1,n+1):\n            if not app[i]:\n                res.append(i)\n\n        return res"
         },
         {
           "path": "problems/lc-find-all-numbers-disappeared-in-an-array/README.md",
-          "content": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 92 ms (beats 5.3%)\n- Memory: 37.3 MB (beats 10.9%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n"
+          "content": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 12 ms (beats 99.9%)\n- Memory: 31.2 MB (beats 28.3%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n"
         }
       ],
       "lang": {
@@ -1997,12 +1997,12 @@
         "ext": "py",
         "slug": "python3"
       },
-      "runtime": "92 ms",
-      "memory": "37.3 MB",
-      "runtimePct": 5.337000000000008,
-      "memoryPct": 10.859700000000041,
-      "timestamp": 1796923964000,
-      "acRate": 64.84075399854576,
+      "runtime": "12 ms",
+      "memory": "31.2 MB",
+      "runtimePct": 99.85740000000001,
+      "memoryPct": 28.30660000000004,
+      "timestamp": 1796924174000,
+      "acRate": 64.84077524078052,
       "likes": 10690,
       "dislikes": 566,
       "similar": [
@@ -2058,7 +2058,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-find-all-numbers-disappeared-in-an-array/lc-find-all-numbers-disappeared-in-an-array.py",
+        "problems/lc-find-all-numbers-disappeared-in-an-array/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-find-first-palindromic-string-in-the-array::2037070307",

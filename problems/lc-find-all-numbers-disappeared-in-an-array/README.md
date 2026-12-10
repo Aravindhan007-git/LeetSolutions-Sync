@@ -7,8 +7,8 @@
 | Problem ID | `lc-find-all-numbers-disappeared-in-an-array` |
 | Topics | Array, Hash Table |
 | Solved | 2026-12-10 |
-| Runtime | 92 ms (beats 5.337000000000008%) |
-| Memory | 37.3 MB (beats 10.859700000000041%) |
+| Runtime | 12 ms (beats 99.85740000000001%) |
+| Memory | 31.2 MB (beats 28.30660000000004%) |
 
 ## Problem Statement
 
@@ -44,15 +44,16 @@ Given an array `nums` of `n` integers where `nums[i]` is in the range `[1, n]`, 
 ```Python3
 class Solution:
     def findDisappearedNumbers(self, nums: list[int]) -> list[int]:
-        nums.sort()
         n = len(nums)
-        s = {num:0 for num in range(1,n+1)}
-        for v in nums:
-            s[v]+=1
-        res = []
-        for v in s:
-            if s.get(v,0) == 0:
-                res.append(v)
-        return res
+        app = [False]*(n+1)
+        for num in nums:
+            app[num] = True
 
+        res = []
+
+        for i in range(1,n+1):
+            if not app[i]:
+                res.append(i)
+
+        return res
 ```
