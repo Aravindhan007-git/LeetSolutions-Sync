@@ -1,10 +1,10 @@
 <!-- codeledger:gamification:start -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card-light.svg?v=2105-10-130-2026-12-10">
-  <img src="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card.svg?v=2105-10-130-2026-12-10" alt="Streak card" width="420">
+  <source media="(prefers-color-scheme: light)" srcset="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card-light.svg?v=2105-10-130-2026-12-11">
+  <img src="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card.svg?v=2105-10-130-2026-12-11" alt="Streak card" width="420">
 </picture>
 
-![Streak](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/streak.svg?v=2105-10-130-2026-12-10) ![Points](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/points.svg?v=2105-10-130-2026-12-10) ![Level](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/level.svg?v=2105-10-130-2026-12-10) ![Solved by difficulty](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/difficulty.svg?v=2105-10-130-2026-12-10) ![Freezes](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/freezes.svg?v=2105-10-130-2026-12-10)
+![Streak](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/streak.svg?v=2105-10-130-2026-12-11) ![Points](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/points.svg?v=2105-10-130-2026-12-11) ![Level](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/level.svg?v=2105-10-130-2026-12-11) ![Solved by difficulty](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/difficulty.svg?v=2105-10-130-2026-12-11) ![Freezes](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/freezes.svg?v=2105-10-130-2026-12-11)
 
 🩸 First Blood · 🔟 Ten Down · 💯 Century · 🔥 Week On Fire · 🎯 Well Rounded · ⚡ Double Day · 🪃 Comeback · ⭐ Engineer
 <!-- codeledger:gamification:end -->
