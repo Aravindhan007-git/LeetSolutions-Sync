@@ -249,6 +249,23 @@
       "Math"
     ]
   },
+  "leetcode::find-all-numbers-disappeared-in-an-array": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "find-all-numbers-disappeared-in-an-array",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796924089332
+      }
+    ],
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
   "leetcode::find-if-path-exists-in-graph": {
     "difficulty": "Easy",
     "lang": "Python3",
@@ -786,6 +803,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796922546349
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796922724027
       }
     ],
     "tags": [

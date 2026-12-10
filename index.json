@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-10T17:09:07.118Z",
+  "updatedAt": "2026-12-10T17:34:49.521Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 129,
-    "easy": 81,
+    "total": 130,
+    "easy": 82,
     "medium": 43,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 129
+      "leetcode": 130
     },
     "byLang": {
-      "Python3": 119,
+      "Python3": 120,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 65,
+      "Array": 66,
       "Stack": 3,
       "Dynamic Programming": 5,
       "Tree": 1,
@@ -1966,6 +1966,99 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-find-all-numbers-disappeared-in-an-array",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Find All Numbers Disappeared in an Array",
+      "titleSlug": "find-all-numbers-disappeared-in-an-array",
+      "difficulty": "Easy",
+      "topic": "Hash Table",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "canonical": null,
+      "readmeContent": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 92 ms (beats 5.3%)\n- Memory: 37.3 MB (beats 10.9%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n",
+      "code": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        nums.sort()\n        n = len(nums)\n        s = {num:0 for num in range(1,n+1)}\n        for v in nums:\n            s[v]+=1\n        res = []\n        for v in s:\n            if s.get(v,0) == 0:\n                res.append(v)\n        return res\n",
+      "files": [
+        {
+          "path": "problems/lc-find-all-numbers-disappeared-in-an-array/lc-find-all-numbers-disappeared-in-an-array.py",
+          "content": "class Solution:\n    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:\n        nums.sort()\n        n = len(nums)\n        s = {num:0 for num in range(1,n+1)}\n        for v in nums:\n            s[v]+=1\n        res = []\n        for v in s:\n            if s.get(v,0) == 0:\n                res.append(v)\n        return res\n"
+        },
+        {
+          "path": "problems/lc-find-all-numbers-disappeared-in-an-array/README.md",
+          "content": "# [448] Find All Numbers Disappeared in an Array\n**Difficulty:** Easy  |  **Acceptance:** 64.8%  |  **Likes:** 10690 / **Dislikes:** 566\n**Tags:** `Array`, `Hash Table`\n## Problem\nGiven an array nums of n integers where nums[i] is in the range [1, n], return an array of all the integers in the range [1, n] that do not appear in nums.\n\n&nbsp;\nExample 1:\nInput: nums = [4,3,2,7,8,2,3,1]\nOutput: [5,6]\nExample 2:\nInput: nums = [1,1]\nOutput: [2]\n\n&nbsp;\nConstraints:\n\n\tn == nums.length\n\t1 <= n <= 105\n\t1 <= nums[i] <= n\n\n&nbsp;\nFollow up: Could you do it without extra space and in O(n) runtime? You may assume the returned list does not count as extra space.\n## My Submission\n\n- Runtime: 92 ms (beats 5.3%)\n- Memory: 37.3 MB (beats 10.9%)\n\n## Similar Problems\n\n- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) — Hard\n- [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) — Medium\n- [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) — Medium\n- [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) — Medium\n- [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "92 ms",
+      "memory": "37.3 MB",
+      "runtimePct": 5.337000000000008,
+      "memoryPct": 10.859700000000041,
+      "timestamp": 1796923964000,
+      "acRate": 64.84075399854576,
+      "likes": 10690,
+      "dislikes": 566,
+      "similar": [
+        {
+          "difficulty": "Hard",
+          "titleSlug": "first-missing-positive",
+          "title": "First Missing Positive",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "find-all-duplicates-in-an-array",
+          "title": "Find All Duplicates in an Array",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "find-unique-binary-string",
+          "title": "Find Unique Binary String",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "append-k-integers-with-minimal-sum",
+          "title": "Append K Integers With Minimal Sum",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "replace-elements-in-an-array",
+          "title": "Replace Elements in an Array",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "maximum-number-of-integers-to-choose-from-a-range-i",
+          "title": "Maximum Number of Integers to Choose From a Range I",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "find-all-numbers-disappeared-in-an-array-ii",
+          "title": "Find All Numbers Disappeared in an Array II",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given an array <code>nums</code> of <code>n</code> integers where <code>nums[i]</code> is in the range <code>[1, n]</code>, return <em>an array of all the integers in the range</em> <code>[1, n]</code> <em>that do not appear in</em> <code>nums</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> nums = [4,3,2,7,8,2,3,1]\n<strong>Output:</strong> [5,6]\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> nums = [1,1]\n<strong>Output:</strong> [2]\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>\n\t<li><code>1 &lt;= nums[i] &lt;= n</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Could you do it without extra space and in <code>O(n)</code> runtime? You may assume the returned list does not count as extra space.</p>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-find-first-palindromic-string-in-the-array::2037070307",
@@ -6765,7 +6858,7 @@
       "runtimePct": 74.88620000000002,
       "memoryPct": 46.575800000000086,
       "timestamp": 1796922420000,
-      "acRate": 70.19882217313032,
+      "acRate": 70.21879444882046,
       "likes": 893,
       "dislikes": 47,
       "similar": [
@@ -6791,7 +6884,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-replace-elements-in-an-array/lc-replace-elements-in-an-array.py",
+        "problems/lc-replace-elements-in-an-array/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-reverse-integer::1994647257",
