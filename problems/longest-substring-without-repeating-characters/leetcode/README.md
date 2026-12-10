@@ -7,8 +7,8 @@
 | Problem ID | `lc-longest-substring-without-repeating-characters` |
 | Topics | String, Hash Table, Sliding Window |
 | Solved | 2026-12-06 |
-| Runtime | 433 ms (beats 11.740700000000112%) |
-| Memory | 21.5 MB (beats 10.5883%) |
+| Runtime | 433 ms (beats 11.806900000000208%) |
+| Memory | 21.5 MB (beats 10.534000000000002%) |
 
 ## Problem Statement
 

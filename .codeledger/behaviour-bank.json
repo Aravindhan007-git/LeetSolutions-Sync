@@ -416,6 +416,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1796575206530
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796835228934
       }
     ],
     "tags": [
@@ -769,6 +774,24 @@
     "tags": [
       "Linked List",
       "Recursion"
+    ]
+  },
+  "leetcode::replace-elements-in-an-array": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "replace-elements-in-an-array",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1796922546349
+      }
+    ],
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
     ]
   },
   "leetcode::reverse-linked-list": {
