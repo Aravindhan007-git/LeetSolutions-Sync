@@ -1014,6 +1014,29 @@
       "Bit Manipulation"
     ]
   },
+  "leetcode::top-k-frequent-elements": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "top-k-frequent-elements",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797011584326
+      }
+    ],
+    "tags": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Bucket Sort",
+      "Counting",
+      "Quickselect"
+    ]
+  },
   "leetcode::two-sum": {
     "difficulty": "Easy",
     "lang": "Python3",

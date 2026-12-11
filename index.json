@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-10T17:38:21.863Z",
+  "updatedAt": "2026-12-11T17:53:04.438Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 130,
+    "total": 131,
     "easy": 82,
-    "medium": 43,
+    "medium": 44,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 130
+      "leetcode": 131
     },
     "byLang": {
-      "Python3": 120,
+      "Python3": 121,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 66,
+      "Array": 67,
       "Stack": 3,
       "Dynamic Programming": 5,
       "Tree": 1,
@@ -9270,6 +9270,131 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-top-k-frequent-elements",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Top K Frequent Elements",
+      "titleSlug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "topic": "Heap (Priority Queue)",
+      "tags": [
+        "Array",
+        "Heap (Priority Queue)",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 347,
+            "platform": "leetcode",
+            "slug": "top-k-frequent-elements"
+          }
+        ],
+        "canonicalId": "top-k-frequent-elements",
+        "canonicalTitle": "Top K Frequent Elements",
+        "confirmedBy": "system-init",
+        "difficulty": "medium",
+        "pattern": "heap",
+        "tags": [
+          "array",
+          "heap"
+        ],
+        "topic": "heap",
+        "voteCount": 93
+      },
+      "readmeContent": "# [347] Top K Frequent Elements\n**Difficulty:** Medium  |  **Acceptance:** 67.8%  |  **Likes:** 20164 / **Dislikes:** 875\n**Tags:** `Array`, `Hash Table`, `Divide and Conquer`, `Sorting`, `Heap (Priority Queue)`, `Bucket Sort`, `Counting`, `Quickselect`\n## Problem\nGiven an integer array nums and an integer k, return the k most frequent elements. You may return the answer in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,1,1,2,2,3], k = 2\n\nOutput: [1,2]\n\nExample 2:\n\nInput: nums = [1], k = 1\n\nOutput: [1]\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\nOutput: [1,2]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 105\n\t-104 <= nums[i] <= 104\n\tk is in the range [1, the number of unique elements in the array].\n\tIt is guaranteed that the answer is unique.\n\n&nbsp;\nFollow up: Your algorithm's time complexity must be better than O(n log n), where n is the array's size.\n## My Submission\n\n- Runtime: 5 ms (beats 58.4%)\n- Memory: 22.8 MB (beats 54.3%)\n\n## Similar Problems\n\n- [Word Frequency](https://leetcode.com/problems/word-frequency/) — Medium\n- [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) — Medium\n- [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) — Medium\n- [Split Array into Consecutive Subsequences](https://leetcode.com/problems/split-array-into-consecutive-subsequences/) — Medium\n- [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) — Medium\n",
+      "code": "class Solution:\n    def topKFrequent(self, nums: list[int], k: int) -> list[int]:\n        s = {num: 0 for num in set(nums)}\n        \n        for v in nums:\n            s[v] = s[v]+1\n\n        s = dict(sorted(s.items(), key = lambda x: x[1], reverse = True))\n\n        res = list(s.keys())[:k]\n        return res",
+      "files": [
+        {
+          "path": "problems/top-k-frequent-elements/leetcode/lc-top-k-frequent-elements.py",
+          "content": "class Solution:\n    def topKFrequent(self, nums: list[int], k: int) -> list[int]:\n        s = {num: 0 for num in set(nums)}\n        \n        for v in nums:\n            s[v] = s[v]+1\n\n        s = dict(sorted(s.items(), key = lambda x: x[1], reverse = True))\n\n        res = list(s.keys())[:k]\n        return res"
+        },
+        {
+          "path": "problems/top-k-frequent-elements/README.md",
+          "content": "# [347] Top K Frequent Elements\n**Difficulty:** Medium  |  **Acceptance:** 67.8%  |  **Likes:** 20164 / **Dislikes:** 875\n**Tags:** `Array`, `Hash Table`, `Divide and Conquer`, `Sorting`, `Heap (Priority Queue)`, `Bucket Sort`, `Counting`, `Quickselect`\n## Problem\nGiven an integer array nums and an integer k, return the k most frequent elements. You may return the answer in any order.\n\n&nbsp;\nExample 1:\n\nInput: nums = [1,1,1,2,2,3], k = 2\n\nOutput: [1,2]\n\nExample 2:\n\nInput: nums = [1], k = 1\n\nOutput: [1]\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\nOutput: [1,2]\n\n&nbsp;\nConstraints:\n\n\t1 <= nums.length <= 105\n\t-104 <= nums[i] <= 104\n\tk is in the range [1, the number of unique elements in the array].\n\tIt is guaranteed that the answer is unique.\n\n&nbsp;\nFollow up: Your algorithm's time complexity must be better than O(n log n), where n is the array's size.\n## My Submission\n\n- Runtime: 5 ms (beats 58.4%)\n- Memory: 22.8 MB (beats 54.3%)\n\n## Similar Problems\n\n- [Word Frequency](https://leetcode.com/problems/word-frequency/) — Medium\n- [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) — Medium\n- [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) — Medium\n- [Split Array into Consecutive Subsequences](https://leetcode.com/problems/split-array-into-consecutive-subsequences/) — Medium\n- [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "5 ms",
+      "memory": "22.8 MB",
+      "runtimePct": 58.417,
+      "memoryPct": 54.30020000000001,
+      "timestamp": 1797011460000,
+      "acRate": 67.80010780470244,
+      "likes": 20164,
+      "dislikes": 875,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "word-frequency",
+          "title": "Word Frequency",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "kth-largest-element-in-an-array",
+          "title": "Kth Largest Element in an Array",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "sort-characters-by-frequency",
+          "title": "Sort Characters By Frequency",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "split-array-into-consecutive-subsequences",
+          "title": "Split Array into Consecutive Subsequences",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "top-k-frequent-words",
+          "title": "Top K Frequent Words",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "k-closest-points-to-origin",
+          "title": "K Closest Points to Origin",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "sender-with-largest-word-count",
+          "title": "Sender With Largest Word Count",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "most-frequent-even-element",
+          "title": "Most Frequent Even Element",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given an integer array <code>nums</code> and an integer <code>k</code>, return <em>the</em> <code>k</code> <em>most frequent elements</em>. You may return the answer in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,1,1,2,2,3], k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1,2]</span></p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1], k = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1]</span></p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,2,1,2,1,2,3,1,3,2], k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">[1,2]</span></p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>\n\t<li><code>k</code> is in the range <code>[1, the number of unique elements in the array]</code>.</li>\n\t<li>It is <strong>guaranteed</strong> that the answer is <strong>unique</strong>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow up:</strong> Your algorithm&#39;s time complexity must be better than <code>O(n log n)</code>, where n is the array&#39;s size.</p>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/top-k-frequent-elements/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-two-sum",
