@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "asOf": "2026-12-12",
-  "currentStreak": 11,
-  "longestStreak": 11,
-  "freezes": 4,
+  "asOf": "2026-12-13",
+  "currentStreak": 12,
+  "longestStreak": 12,
+  "freezes": 3,
   "totalPoints": 2150,
   "totalSolves": 133,
   "totalRecalls": 0,
