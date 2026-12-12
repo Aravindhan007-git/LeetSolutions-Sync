@@ -250,6 +250,22 @@
       "Linked List"
     ]
   },
+  "leetcode::detect-capital": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "detect-capital",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797067027941
+      }
+    ],
+    "tags": [
+      "String"
+    ]
+  },
   "leetcode::digit-frequency-score": {
     "difficulty": "Easy",
     "lang": "Python3",

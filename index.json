@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T05:45:52.939Z",
+  "updatedAt": "2026-12-12T09:17:08.095Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 132,
-    "easy": 83,
+    "total": 133,
+    "easy": 84,
     "medium": 44,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 132
+      "leetcode": 133
     },
     "byLang": {
-      "Python3": 122,
+      "Python3": 123,
       "MySQL": 1,
       "C": 9
     },
@@ -23,10 +23,10 @@
       "Tree": 1,
       "Database": 1,
       "Linked List": 12,
+      "String": 14,
       "Hash Table": 5,
       "Depth-First Search": 1,
       "Two Pointers": 10,
-      "String": 13,
       "Backtracking": 1,
       "Untagged": 1,
       "Grid": 1
@@ -1416,7 +1416,11 @@
       "_requestAIReview": true,
       "platform": "leetcode",
       "methods": [],
-      "manuallyEdited": false
+      "manuallyEdited": false,
+      "_committedPaths": [
+        "problems/contains-duplicate/leetcode/lc-contains-duplicate.py",
+        "problems/contains-duplicate/leetcode/README.md"
+      ]
     },
     {
       "id": "lc-contains-duplicate::2029587341",
@@ -1873,6 +1877,74 @@
       "notes": "",
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-detect-capital",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Detect Capital",
+      "titleSlug": "detect-capital",
+      "difficulty": "Easy",
+      "topic": "String",
+      "tags": [
+        "String"
+      ],
+      "canonical": null,
+      "readmeContent": "# [520] Detect Capital\n**Difficulty:** Easy  |  **Acceptance:** 57.2%  |  **Likes:** 3663 / **Dislikes:** 478\n**Tags:** `String`\n## Problem\nWe define the usage of capitals in a word to be right when one of the following cases holds:\n\n\tAll letters in this word are capitals, like \"USA\".\n\tAll letters in this word are not capitals, like \"leetcode\".\n\tOnly the first letter in this word is capital, like \"Google\".\n\nGiven a string word, return true if the usage of capitals in it is right.\n\n&nbsp;\nExample 1:\nInput: word = \"USA\"\nOutput: true\nExample 2:\nInput: word = \"FlaG\"\nOutput: false\n\n&nbsp;\nConstraints:\n\n\t1 <= word.length <= 100\n\tword consists of lowercase and uppercase English letters.\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.1 MB (beats 64.6%)\n\n## Similar Problems\n\n- [Capitalize the Title](https://leetcode.com/problems/capitalize-the-title/) — Easy\n- [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) — Medium\n- [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) — Easy\n",
+      "code": "class Solution:\n    def detectCapitalUse(self, word: str) -> bool:\n        word = list(word)\n        n = len(word)\n        f = True\n        cl = 0\n        for i in range(n):\n            if i == 0 and (ord(word[i]) >= 65 and ord(word[i]) <= 90):\n                cl += 1\n                f = True\n            elif i > 0 and (ord(word[i]) >= 65 and ord(word[i]) <= 90):\n                cl += 1\n                f = False\n        if cl == n:\n            return True\n        else:\n            return f",
+      "files": [
+        {
+          "path": "problems/lc-detect-capital/lc-detect-capital.py",
+          "content": "class Solution:\n    def detectCapitalUse(self, word: str) -> bool:\n        word = list(word)\n        n = len(word)\n        f = True\n        cl = 0\n        for i in range(n):\n            if i == 0 and (ord(word[i]) >= 65 and ord(word[i]) <= 90):\n                cl += 1\n                f = True\n            elif i > 0 and (ord(word[i]) >= 65 and ord(word[i]) <= 90):\n                cl += 1\n                f = False\n        if cl == n:\n            return True\n        else:\n            return f"
+        },
+        {
+          "path": "problems/lc-detect-capital/README.md",
+          "content": "# [520] Detect Capital\n**Difficulty:** Easy  |  **Acceptance:** 57.2%  |  **Likes:** 3663 / **Dislikes:** 478\n**Tags:** `String`\n## Problem\nWe define the usage of capitals in a word to be right when one of the following cases holds:\n\n\tAll letters in this word are capitals, like \"USA\".\n\tAll letters in this word are not capitals, like \"leetcode\".\n\tOnly the first letter in this word is capital, like \"Google\".\n\nGiven a string word, return true if the usage of capitals in it is right.\n\n&nbsp;\nExample 1:\nInput: word = \"USA\"\nOutput: true\nExample 2:\nInput: word = \"FlaG\"\nOutput: false\n\n&nbsp;\nConstraints:\n\n\t1 <= word.length <= 100\n\tword consists of lowercase and uppercase English letters.\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.1 MB (beats 64.6%)\n\n## Similar Problems\n\n- [Capitalize the Title](https://leetcode.com/problems/capitalize-the-title/) — Easy\n- [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) — Medium\n- [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) — Easy\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.1 MB",
+      "runtimePct": 100,
+      "memoryPct": 64.63199999999999,
+      "timestamp": 1797066901000,
+      "acRate": 57.23089819184754,
+      "likes": 3663,
+      "dislikes": 478,
+      "similar": [
+        {
+          "difficulty": "Easy",
+          "titleSlug": "capitalize-the-title",
+          "title": "Capitalize the Title",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "count-the-number-of-special-characters-ii",
+          "title": "Count the Number of Special Characters II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "count-the-number-of-special-characters-i",
+          "title": "Count the Number of Special Characters I",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>We define the usage of capitals in a word to be right when one of the following cases holds:</p>\n\n<ul>\n\t<li>All letters in this word are capitals, like <code>&quot;USA&quot;</code>.</li>\n\t<li>All letters in this word are not capitals, like <code>&quot;leetcode&quot;</code>.</li>\n\t<li>Only the first letter in this word is capital, like <code>&quot;Google&quot;</code>.</li>\n</ul>\n\n<p>Given a string <code>word</code>, return <code>true</code> if the usage of capitals in it is right.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<pre><strong>Input:</strong> word = \"USA\"\n<strong>Output:</strong> true\n</pre><p><strong class=\"example\">Example 2:</strong></p>\n<pre><strong>Input:</strong> word = \"FlaG\"\n<strong>Output:</strong> false\n</pre>\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= word.length &lt;= 100</code></li>\n\t<li><code>word</code> consists of lowercase and uppercase English letters.</li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/detect-capital/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-digit-frequency-score",
