@@ -260,6 +260,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1797067027941
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797067441390
       }
     ],
     "tags": [
@@ -830,6 +835,22 @@
     "tags": [
       "Linked List",
       "Recursion"
+    ]
+  },
+  "leetcode::replace-all-digits-with-characters": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "replace-all-digits-with-characters",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797161889123
+      }
+    ],
+    "tags": [
+      "String"
     ]
   },
   "leetcode::replace-elements-in-an-array": {
