@@ -8,7 +8,7 @@
 | Topics | String |
 | Solved | 2026-12-13 |
 | Runtime | 0 ms (beats 100%) |
-| Memory | 19.2 MB (beats 30.444000000000006%) |
+| Memory | 19.4 MB (beats 6.342500000000005%) |
 
 ## Problem Statement
 
@@ -61,8 +61,7 @@ Return `s`_ _after replacing all digits. It is **guaranteed** that_ _`shift(s[i-
 class Solution:
     def replaceDigits(self, s: str) -> str:
         s = list(s)
-        n = len(s)
-        for i in range(n):
+        for i in range(len(s)):
             if i % 2 != 0:
                 s[i] = chr(ord(s[i-1]) + int(s[i]))
 
