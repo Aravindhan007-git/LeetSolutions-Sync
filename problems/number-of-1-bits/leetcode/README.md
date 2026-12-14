@@ -7,8 +7,8 @@
 | Problem ID | `lc-number-of-1-bits` |
 | Topics | Bit, Divide and Conquer, Bit Manipulation |
 | Solved | 2026-12-14 |
-| Runtime | 1 ms (beats 43.717%) |
-| Memory | 19.3 MB (beats 7.914800000000003%) |
+| Runtime | 0 ms (beats 100%) |
+| Memory | 19.3 MB (beats 28.805900000000005%) |
 
 ## Problem Statement
 
@@ -61,6 +61,5 @@ The input binary string **1111111111111111111111111111101** has a total of thirt
 ```Python3
 class Solution:
     def hammingWeight(self, n: int) -> int:
-        s = list(bin(n)[2:])
-        return s.count("1")
+        return list(bin(n)[2:]).count("1")
 ```
