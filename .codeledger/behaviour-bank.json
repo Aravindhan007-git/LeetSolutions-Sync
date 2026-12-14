@@ -1084,6 +1084,25 @@
       "Bit Manipulation"
     ]
   },
+  "leetcode::sum-of-left-leaves": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "sum-of-left-leaves",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797232431693
+      }
+    ],
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "leetcode::top-k-frequent-elements": {
     "difficulty": "Medium",
     "lang": "Python3",

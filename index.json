@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T11:40:43.594Z",
+  "updatedAt": "2026-12-14T07:13:51.843Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 134,
-    "easy": 85,
+    "total": 135,
+    "easy": 86,
     "medium": 44,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 134
+      "leetcode": 135
     },
     "byLang": {
-      "Python3": 124,
+      "Python3": 125,
       "MySQL": 1,
       "C": 9
     },
@@ -20,7 +20,7 @@
       "Array": 68,
       "Stack": 3,
       "Dynamic Programming": 5,
-      "Tree": 1,
+      "Tree": 2,
       "Database": 1,
       "Linked List": 12,
       "String": 15,
@@ -9391,6 +9391,58 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-sum-of-left-leaves",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Sum of Left Leaves",
+      "titleSlug": "sum-of-left-leaves",
+      "difficulty": "Easy",
+      "topic": "Depth-First Search",
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "canonical": null,
+      "readmeContent": "# [404] Sum of Left Leaves\n**Difficulty:** Easy  |  **Acceptance:** 63.4%  |  **Likes:** 5875 / **Dislikes:** 330\n**Tags:** `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree`\n## Problem\nGiven the root of a binary tree, return the sum of all left leaves.\n\nA leaf is a node with no children. A left leaf is a leaf that is the left child of another node.\n\n&nbsp;\nExample 1:\n\nInput: root = [3,9,20,null,null,15,7]\nOutput: 24\nExplanation: There are two left leaves in the binary tree, with values 9 and 15 respectively.\n\nExample 2:\n\nInput: root = [1]\nOutput: 0\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the tree is in the range [1, 1000].\n\t-1000 <= Node.val <= 1000\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.4 MB (beats 31.3%)\n",
+      "code": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:\n        def tree(root):\n            if not root:\n                return 0\n            s = 0\n            if root.left and root.left.left is None and root.left.right is None:\n                s += root.left.val\n            return s + tree(root.left) + tree(root.right)\n        return tree(root)",
+      "files": [
+        {
+          "path": "problems/lc-sum-of-left-leaves/lc-sum-of-left-leaves.py",
+          "content": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:\n        def tree(root):\n            if not root:\n                return 0\n            s = 0\n            if root.left and root.left.left is None and root.left.right is None:\n                s += root.left.val\n            return s + tree(root.left) + tree(root.right)\n        return tree(root)"
+        },
+        {
+          "path": "problems/lc-sum-of-left-leaves/README.md",
+          "content": "# [404] Sum of Left Leaves\n**Difficulty:** Easy  |  **Acceptance:** 63.4%  |  **Likes:** 5875 / **Dislikes:** 330\n**Tags:** `Tree`, `Depth-First Search`, `Breadth-First Search`, `Binary Tree`\n## Problem\nGiven the root of a binary tree, return the sum of all left leaves.\n\nA leaf is a node with no children. A left leaf is a leaf that is the left child of another node.\n\n&nbsp;\nExample 1:\n\nInput: root = [3,9,20,null,null,15,7]\nOutput: 24\nExplanation: There are two left leaves in the binary tree, with values 9 and 15 respectively.\n\nExample 2:\n\nInput: root = [1]\nOutput: 0\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the tree is in the range [1, 1000].\n\t-1000 <= Node.val <= 1000\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.4 MB (beats 31.3%)\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.4 MB",
+      "runtimePct": 100,
+      "memoryPct": 31.274100000000008,
+      "timestamp": 1797232304000,
+      "acRate": 63.36936926251868,
+      "likes": 5875,
+      "dislikes": 330,
+      "similar": [],
+      "problemStatement": "<p>Given the <code>root</code> of a binary tree, return <em>the sum of all left leaves.</em></p>\n\n<p>A <strong>leaf</strong> is a node with no children. A <strong>left leaf</strong> is a leaf that is the left child of another node.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/04/08/leftsum-tree.jpg\" style=\"width: 277px; height: 302px;\" />\n<pre>\n<strong>Input:</strong> root = [3,9,20,null,null,15,7]\n<strong>Output:</strong> 24\n<strong>Explanation:</strong> There are two left leaves in the binary tree, with values 9 and 15 respectively.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> root = [1]\n<strong>Output:</strong> 0\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li>The number of nodes in the tree is in the range <code>[1, 1000]</code>.</li>\n\t<li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": false,
+      "submissionsUrl": "https://leetcode.com/problems/sum-of-left-leaves/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-third-maximum-number::2034180357",
