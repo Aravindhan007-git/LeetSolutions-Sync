@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:50:37.667Z",
+  "updatedAt": "2026-12-14T07:51:20.522Z",
   "layoutVersion": 3,
   "stats": {
     "total": 136,
@@ -10300,11 +10300,11 @@
       "tags": [],
       "canonical": null,
       "readmeContent": null,
-      "code": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n",
+      "code": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:\n        def tree(root):\n            if not root:\n                return 0\n            s = 0\n            if root.left and root.left.left is None and root.left.right is None:\n                s += root.left.val\n            return s + tree(root.left) + tree(root.right)\n        return tree(root)",
       "files": [
         {
           "path": "problems/lc-undefined/lc-undefined.py",
-          "content": "class Solution:\n    def subsets(self, nums: list[int]) -> list[list[int]]:\n        res = []\n        def bt(st,path):\n            res.append(path[:])\n\n            for i in range(st,len(nums)):\n                path.append(nums[i])\n\n                bt(i+1,path)\n\n                path.pop()\n\n        bt(0,[])\n        return res\n\n"
+          "content": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:\n        def tree(root):\n            if not root:\n                return 0\n            s = 0\n            if root.left and root.left.left is None and root.left.right is None:\n                s += root.left.val\n            return s + tree(root.left) + tree(root.right)\n        return tree(root)"
         }
       ],
       "lang": {
@@ -10313,10 +10313,10 @@
         "slug": "python3"
       },
       "runtime": "0 ms",
-      "memory": "19.2 MB",
+      "memory": "19.4 MB",
       "runtimePct": 100,
-      "memoryPct": 88.0849,
-      "timestamp": 1796317858000,
+      "memoryPct": 31.274100000000008,
+      "timestamp": 1797232304000,
       "acRate": null,
       "likes": null,
       "dislikes": null,
