@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T07:13:51.843Z",
+  "updatedAt": "2026-12-14T07:47:59.879Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 135,
-    "easy": 86,
+    "total": 136,
+    "easy": 87,
     "medium": 44,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 135
+      "leetcode": 136
     },
     "byLang": {
-      "Python3": 125,
+      "Python3": 126,
       "MySQL": 1,
       "C": 9
     },
@@ -28,6 +28,7 @@
       "Depth-First Search": 1,
       "Two Pointers": 10,
       "Backtracking": 1,
+      "Bit": 1,
       "Untagged": 1,
       "Grid": 1
     }
@@ -5551,6 +5552,125 @@
       "manuallyEdited": false
     },
     {
+      "id": "lc-number-of-1-bits",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Number of 1 Bits",
+      "titleSlug": "number-of-1-bits",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "tags": [
+        "Bit",
+        "Divide and Conquer",
+        "Bit Manipulation"
+      ],
+      "canonical": {
+        "addedAt": "2025-04-24",
+        "aliases": [
+          {
+            "id": 191,
+            "platform": "leetcode",
+            "slug": "number-of-1-bits"
+          }
+        ],
+        "canonicalId": "number-of-1-bits",
+        "canonicalTitle": "Number of 1 Bits",
+        "confirmedBy": "system-init",
+        "difficulty": "easy",
+        "pattern": "bit",
+        "tags": [
+          "bit"
+        ],
+        "topic": "bit-manipulation",
+        "voteCount": 92
+      },
+      "readmeContent": "# [191] Number of 1 Bits\n**Difficulty:** Easy  |  **Acceptance:** 78.0%  |  **Likes:** 7343 / **Dislikes:** 1379\n**Tags:** `Divide and Conquer`, `Bit Manipulation`\n## Problem\nGiven a positive integer n, write a function that returns the number of set bits in its binary representation (also known as the Hamming weight).\n\n&nbsp;\nExample 1:\n\nInput: n = 11\n\nOutput: 3\n\nExplanation:\n\nThe input binary string 1011 has a total of three set bits.\n\nExample 2:\n\nInput: n = 128\n\nOutput: 1\n\nExplanation:\n\nThe input binary string 10000000 has a total of one set bit.\n\nExample 3:\n\nInput: n = 2147483645\n\nOutput: 30\n\nExplanation:\n\nThe input binary string 1111111111111111111111111111101 has a total of thirty set bits.\n\n&nbsp;\nConstraints:\n\n\t1 <= n <= 231 - 1\n\n&nbsp;\nFollow up: If this function is called many times, how would you optimize it?\n## My Submission\n\n- Runtime: 1 ms (beats 43.7%)\n- Memory: 19.3 MB (beats 7.9%)\n\n## Similar Problems\n\n- [Reverse Bits](https://leetcode.com/problems/reverse-bits/) — Easy\n- [Power of Two](https://leetcode.com/problems/power-of-two/) — Easy\n- [Counting Bits](https://leetcode.com/problems/counting-bits/) — Easy\n- [Binary Watch](https://leetcode.com/problems/binary-watch/) — Easy\n- [Hamming Distance](https://leetcode.com/problems/hamming-distance/) — Easy\n",
+      "code": "class Solution:\n    def hammingWeight(self, n: int) -> int:\n        s = list(bin(n)[2:])\n        return s.count(\"1\")",
+      "files": [
+        {
+          "path": "problems/number-of-1-bits/leetcode/lc-number-of-1-bits.py",
+          "content": "class Solution:\n    def hammingWeight(self, n: int) -> int:\n        s = list(bin(n)[2:])\n        return s.count(\"1\")"
+        },
+        {
+          "path": "problems/number-of-1-bits/README.md",
+          "content": "# [191] Number of 1 Bits\n**Difficulty:** Easy  |  **Acceptance:** 78.0%  |  **Likes:** 7343 / **Dislikes:** 1379\n**Tags:** `Divide and Conquer`, `Bit Manipulation`\n## Problem\nGiven a positive integer n, write a function that returns the number of set bits in its binary representation (also known as the Hamming weight).\n\n&nbsp;\nExample 1:\n\nInput: n = 11\n\nOutput: 3\n\nExplanation:\n\nThe input binary string 1011 has a total of three set bits.\n\nExample 2:\n\nInput: n = 128\n\nOutput: 1\n\nExplanation:\n\nThe input binary string 10000000 has a total of one set bit.\n\nExample 3:\n\nInput: n = 2147483645\n\nOutput: 30\n\nExplanation:\n\nThe input binary string 1111111111111111111111111111101 has a total of thirty set bits.\n\n&nbsp;\nConstraints:\n\n\t1 <= n <= 231 - 1\n\n&nbsp;\nFollow up: If this function is called many times, how would you optimize it?\n## My Submission\n\n- Runtime: 1 ms (beats 43.7%)\n- Memory: 19.3 MB (beats 7.9%)\n\n## Similar Problems\n\n- [Reverse Bits](https://leetcode.com/problems/reverse-bits/) — Easy\n- [Power of Two](https://leetcode.com/problems/power-of-two/) — Easy\n- [Counting Bits](https://leetcode.com/problems/counting-bits/) — Easy\n- [Binary Watch](https://leetcode.com/problems/binary-watch/) — Easy\n- [Hamming Distance](https://leetcode.com/problems/hamming-distance/) — Easy\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "1 ms",
+      "memory": "19.3 MB",
+      "runtimePct": 43.717,
+      "memoryPct": 7.914800000000003,
+      "timestamp": 1797234351000,
+      "acRate": 77.97049898729762,
+      "likes": 7343,
+      "dislikes": 1379,
+      "similar": [
+        {
+          "difficulty": "Easy",
+          "titleSlug": "reverse-bits",
+          "title": "Reverse Bits",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "power-of-two",
+          "title": "Power of Two",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "counting-bits",
+          "title": "Counting Bits",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "binary-watch",
+          "title": "Binary Watch",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "hamming-distance",
+          "title": "Hamming Distance",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "binary-number-with-alternating-bits",
+          "title": "Binary Number with Alternating Bits",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "prime-number-of-set-bits-in-binary-representation",
+          "title": "Prime Number of Set Bits in Binary Representation",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Easy",
+          "titleSlug": "convert-date-to-binary",
+          "title": "Convert Date to Binary",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a positive integer <code>n</code>, write a function that returns the number of <span data-keyword=\"set-bit\">set bits</span> in its binary representation (also known as the <a href=\"http://en.wikipedia.org/wiki/Hamming_weight\" target=\"_blank\">Hamming weight</a>).</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 11</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>1011</strong> has a total of three set bits.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 128</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>10000000</strong> has a total of one set bit.</p>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 2147483645</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">30</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The input binary string <strong>1111111111111111111111111111101</strong> has a total of thirty set bits.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>\n</ul>\n\n<p>&nbsp;</p>\n<strong>Follow up:</strong> If this function is called many times, how would you optimize it?",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/number-of-1-bits/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
+    },
+    {
       "id": "lc-number-of-employees-who-met-the-target::2030713756",
       "submissionId": 2030713756,
       "platform": "leetcode",
@@ -9442,7 +9562,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-sum-of-left-leaves/lc-sum-of-left-leaves.py",
+        "problems/lc-sum-of-left-leaves/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-third-maximum-number::2034180357",

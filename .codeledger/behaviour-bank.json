@@ -673,6 +673,24 @@
       "Stack"
     ]
   },
+  "leetcode::number-of-1-bits": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "number-of-1-bits",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797234479712
+      }
+    ],
+    "tags": [
+      "Bit",
+      "Divide and Conquer",
+      "Bit Manipulation"
+    ]
+  },
   "leetcode::palindrome-partitioning": {
     "difficulty": "Medium",
     "lang": "Python3",
