@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-15T13:55:24.439Z",
+  "updatedAt": "2026-12-15T14:16:44.488Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 139,
+    "total": 140,
     "easy": 89,
-    "medium": 45,
+    "medium": 46,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 139
+      "leetcode": 140
     },
     "byLang": {
-      "Python3": 129,
+      "Python3": 130,
       "MySQL": 1,
       "C": 9
     },
     "byTopic": {
       "Math": 10,
-      "Array": 68,
+      "Array": 69,
       "Stack": 3,
       "String": 16,
       "Dynamic Programming": 5,
@@ -4748,6 +4748,106 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-minimum-path-sum",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Minimum Path Sum",
+      "titleSlug": "minimum-path-sum",
+      "difficulty": "Medium",
+      "topic": "Dynamic Programming",
+      "tags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ],
+      "canonical": null,
+      "readmeContent": "# [64] Minimum Path Sum\n**Difficulty:** Medium  |  **Acceptance:** 69.2%  |  **Likes:** 14021 / **Dislikes:** 209\n**Tags:** `Array`, `Dynamic Programming`, `Matrix`\n## Problem\nGiven a m x n grid filled with non-negative numbers, find a path from top left to bottom right, which minimizes the sum of all numbers along its path.\n\nNote: You can only move either down or right at any point in time.\n\n&nbsp;\nExample 1:\n\nInput: grid = [[1,3,1],[1,5,1],[4,2,1]]\nOutput: 7\nExplanation: Because the path 1 &rarr; 3 &rarr; 1 &rarr; 1 &rarr; 1 minimizes the sum.\n\nExample 2:\n\nInput: grid = [[1,2,3],[4,5,6]]\nOutput: 12\n\n&nbsp;\nConstraints:\n\n\tm == grid.length\n\tn == grid[i].length\n\t1 <= m, n <= 200\n\t0 <= grid[i][j] <= 200\n## My Submission\n\n- Runtime: 9 ms (beats 75.7%)\n- Memory: 21.7 MB (beats 43.4%)\n\n## Similar Problems\n\n- [Unique Paths](https://leetcode.com/problems/unique-paths/) — Medium\n- [Dungeon Game](https://leetcode.com/problems/dungeon-game/) — Hard\n- [Cherry Pickup](https://leetcode.com/problems/cherry-pickup/) — Hard\n- [Minimum Path Cost in a Grid](https://leetcode.com/problems/minimum-path-cost-in-a-grid/) — Medium\n- [Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost/) — Medium\n",
+      "code": "class Solution:\n    def minPathSum(self, grid: list[list[int]]) -> int:\n        r = len(grid)\n        c = len(grid[0])\n        dp = [[0]*(c) for _ in range(r)]\n        dp[0][0]= grid[0][0]\n        for i in range(r):\n            for j in range(c):\n                if i == 0 and j == 0:\n                    continue\n                if i == 0:\n                    dp[i][j] = dp[0][j-1] + grid[0][j]\n                elif j == 0:\n                    dp[i][j] = dp[i-1][0] + grid[i][0]\n                else:\n                    dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1])\n\n        return dp[r-1][c-1]",
+      "files": [
+        {
+          "path": "problems/lc-minimum-path-sum/lc-minimum-path-sum.py",
+          "content": "class Solution:\n    def minPathSum(self, grid: list[list[int]]) -> int:\n        r = len(grid)\n        c = len(grid[0])\n        dp = [[0]*(c) for _ in range(r)]\n        dp[0][0]= grid[0][0]\n        for i in range(r):\n            for j in range(c):\n                if i == 0 and j == 0:\n                    continue\n                if i == 0:\n                    dp[i][j] = dp[0][j-1] + grid[0][j]\n                elif j == 0:\n                    dp[i][j] = dp[i-1][0] + grid[i][0]\n                else:\n                    dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1])\n\n        return dp[r-1][c-1]"
+        },
+        {
+          "path": "problems/lc-minimum-path-sum/README.md",
+          "content": "# [64] Minimum Path Sum\n**Difficulty:** Medium  |  **Acceptance:** 69.2%  |  **Likes:** 14021 / **Dislikes:** 209\n**Tags:** `Array`, `Dynamic Programming`, `Matrix`\n## Problem\nGiven a m x n grid filled with non-negative numbers, find a path from top left to bottom right, which minimizes the sum of all numbers along its path.\n\nNote: You can only move either down or right at any point in time.\n\n&nbsp;\nExample 1:\n\nInput: grid = [[1,3,1],[1,5,1],[4,2,1]]\nOutput: 7\nExplanation: Because the path 1 &rarr; 3 &rarr; 1 &rarr; 1 &rarr; 1 minimizes the sum.\n\nExample 2:\n\nInput: grid = [[1,2,3],[4,5,6]]\nOutput: 12\n\n&nbsp;\nConstraints:\n\n\tm == grid.length\n\tn == grid[i].length\n\t1 <= m, n <= 200\n\t0 <= grid[i][j] <= 200\n## My Submission\n\n- Runtime: 9 ms (beats 75.7%)\n- Memory: 21.7 MB (beats 43.4%)\n\n## Similar Problems\n\n- [Unique Paths](https://leetcode.com/problems/unique-paths/) — Medium\n- [Dungeon Game](https://leetcode.com/problems/dungeon-game/) — Hard\n- [Cherry Pickup](https://leetcode.com/problems/cherry-pickup/) — Hard\n- [Minimum Path Cost in a Grid](https://leetcode.com/problems/minimum-path-cost-in-a-grid/) — Medium\n- [Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "9 ms",
+      "memory": "21.7 MB",
+      "runtimePct": 75.73649999999999,
+      "memoryPct": 43.44949999999997,
+      "timestamp": 1797344074000,
+      "acRate": 69.18399027693795,
+      "likes": 14021,
+      "dislikes": 209,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "unique-paths",
+          "title": "Unique Paths",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "dungeon-game",
+          "title": "Dungeon Game",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "cherry-pickup",
+          "title": "Cherry Pickup",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "minimum-path-cost-in-a-grid",
+          "title": "Minimum Path Cost in a Grid",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "maximum-number-of-points-with-cost",
+          "title": "Maximum Number of Points with Cost",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "minimum-cost-homecoming-of-a-robot-in-a-grid",
+          "title": "Minimum Cost Homecoming of a Robot in a Grid",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Hard",
+          "titleSlug": "paths-in-matrix-whose-sum-is-divisible-by-k",
+          "title": "Paths in Matrix Whose Sum Is Divisible by K",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "minimum-cost-of-a-path-with-special-roads",
+          "title": "Minimum Cost of a Path With Special Roads",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>Given a <code>m x n</code> <code>grid</code> filled with non-negative numbers, find a path from top left to bottom right, which minimizes the sum of all numbers along its path.</p>\n\n<p><strong>Note:</strong> You can only move either down or right at any point in time.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/11/05/minpath.jpg\" style=\"width: 242px; height: 242px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,3,1],[1,5,1],[4,2,1]]\n<strong>Output:</strong> 7\n<strong>Explanation:</strong> Because the path 1 &rarr; 3 &rarr; 1 &rarr; 1 &rarr; 1 minimizes the sum.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> grid = [[1,2,3],[4,5,6]]\n<strong>Output:</strong> 12\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == grid.length</code></li>\n\t<li><code>n == grid[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 200</code></li>\n\t<li><code>0 &lt;= grid[i][j] &lt;= 200</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/minimum-path-sum/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-minimum-size-subarray-sum",

@@ -615,6 +615,24 @@
       "Matrix"
     ]
   },
+  "leetcode::minimum-path-sum": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "minimum-path-sum",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797344204344
+      }
+    ],
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
   "leetcode::minimum-size-subarray-sum": {
     "difficulty": "Medium",
     "lang": "Python3",
