@@ -1,10 +1,10 @@
 <!-- codeledger:gamification:start -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card-light.svg?v=2190-14-137-2026-12-15">
-  <img src="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card.svg?v=2190-14-137-2026-12-15" alt="Streak card" width="420">
+  <source media="(prefers-color-scheme: light)" srcset="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card-light.svg?v=2200-14-138-2026-12-15">
+  <img src="https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/card.svg?v=2200-14-138-2026-12-15" alt="Streak card" width="420">
 </picture>
 
-![Streak](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/streak.svg?v=2190-14-137-2026-12-15) ![Points](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/points.svg?v=2190-14-137-2026-12-15) ![Level](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/level.svg?v=2190-14-137-2026-12-15) ![Solved by difficulty](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/difficulty.svg?v=2190-14-137-2026-12-15) ![Freezes](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/freezes.svg?v=2190-14-137-2026-12-15)
+![Streak](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/streak.svg?v=2200-14-138-2026-12-15) ![Points](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/points.svg?v=2200-14-138-2026-12-15) ![Level](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/level.svg?v=2200-14-138-2026-12-15) ![Solved by difficulty](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/difficulty.svg?v=2200-14-138-2026-12-15) ![Freezes](https://aravindhan007-git.github.io/LeetSolutions-Sync/badges/freezes.svg?v=2200-14-138-2026-12-15)
 
 🩸 First Blood · 🔟 Ten Down · 💯 Century · 🔥 Week On Fire · 🎯 Well Rounded · ⚡ Double Day · 🪃 Comeback · ⭐ Engineer
 <!-- codeledger:gamification:end -->
@@ -17,7 +17,7 @@
 
 # Aravindhan007-git's DSA Solutions
 
-[![Solutions](https://img.shields.io/badge/Solutions-137-06b6d4?style=flat-square&logo=github)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Easy](https://img.shields.io/badge/Easy-88-22c55e?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Medium](https://img.shields.io/badge/Medium-44-f59e0b?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Hard](https://img.shields.io/badge/Hard-4-ef4444?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Languages](https://img.shields.io/badge/Languages-3-8b5cf6?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Platforms](https://img.shields.io/badge/Platforms-1-64748b?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)
+[![Solutions](https://img.shields.io/badge/Solutions-138-06b6d4?style=flat-square&logo=github)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Easy](https://img.shields.io/badge/Easy-89-22c55e?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Medium](https://img.shields.io/badge/Medium-44-f59e0b?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Hard](https://img.shields.io/badge/Hard-4-ef4444?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Languages](https://img.shields.io/badge/Languages-3-8b5cf6?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)  [![Platforms](https://img.shields.io/badge/Platforms-1-64748b?style=flat-square)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)
 
 > Automatically tracked by [CodeLedger](https://codeledger.vkrishna04.me) — every problem solved, committed to Git.
 
@@ -34,13 +34,13 @@
 
 | Total | Easy | Medium | Hard |
 |:-----:|:----:|:------:|:----:|
-| **137** | 88 | 44 | 4 |
+| **138** | 89 | 44 | 4 |
 
-**By Platform:** leetcode (137)
+**By Platform:** leetcode (138)
 
-**Top Languages:** Python3 (127) · C (9) · MySQL (1)
+**Top Languages:** Python3 (128) · C (9) · MySQL (1)
 
-**Top Topics:** Array (68) · String (15) · Linked List (12) · Math (10) · Two Pointers (10) · Dynamic Programming (5) · Hash Table (5) · Stack (3) · Tree (3) · Database (1)
+**Top Topics:** Array (68) · String (16) · Linked List (12) · Math (10) · Two Pointers (10) · Dynamic Programming (5) · Hash Table (5) · Stack (3) · Tree (3) · Database (1)
 
 ---
 
@@ -48,10 +48,10 @@
 
 | Problem | Difficulty | Language | Platform | Date |
 |---------|-----------|----------|----------|------|
+| [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | Easy | Python3 | leetcode | Dec 15 |
 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Python3 | leetcode | Nov 27 |
 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Python3 | leetcode | Sep 18 |
 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Python3 | leetcode | Sep 18 |
-| [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Python3 | leetcode | Sep 16 |
 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | Python3 | leetcode | Jun 23 |
 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Python3 | leetcode | Jun 16 |
 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Python3 | leetcode | Jun 15 |
@@ -100,6 +100,7 @@ Built with [CodeLedger](https://codeledger.vkrishna04.me) · [⭐ Star the exten
 </div>
 
 <!-- CODELEDGER_AUTO_GENERATED_END -->
+
 
 
 

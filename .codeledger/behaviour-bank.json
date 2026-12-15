@@ -35,6 +35,26 @@
       "Binary Tree"
     ]
   },
+  "leetcode::binary-tree-paths": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "binary-tree-paths",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797328060118
+      }
+    ],
+    "tags": [
+      "String",
+      "Backtracking",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
   "leetcode::binary-tree-postorder-traversal": {
     "difficulty": "Easy",
     "lang": "Python3",
@@ -739,6 +759,11 @@
         "elapsedSeconds": 0,
         "lang": "Python3",
         "ts": 1797325745919
+      },
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797326542110
       }
     ],
     "tags": [

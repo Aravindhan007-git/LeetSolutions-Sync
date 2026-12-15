@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T09:09:06.059Z",
+  "updatedAt": "2026-12-15T09:47:40.233Z",
   "layoutVersion": 3,
   "stats": {
-    "total": 137,
-    "easy": 88,
+    "total": 138,
+    "easy": 89,
     "medium": 44,
     "hard": 4,
     "unknownDifficulty": 1,
     "byPlatform": {
-      "leetcode": 137
+      "leetcode": 138
     },
     "byLang": {
-      "Python3": 127,
+      "Python3": 128,
       "MySQL": 1,
       "C": 9
     },
@@ -19,11 +19,11 @@
       "Math": 10,
       "Array": 68,
       "Stack": 3,
+      "String": 16,
       "Dynamic Programming": 5,
       "Tree": 3,
       "Database": 1,
       "Linked List": 12,
-      "String": 15,
       "Hash Table": 5,
       "Depth-First Search": 1,
       "Two Pointers": 10,
@@ -587,6 +587,78 @@
       ],
       "methods": [],
       "manuallyEdited": false
+    },
+    {
+      "id": "lc-binary-tree-paths",
+      "forceCommit": false,
+      "submissionId": null,
+      "title": "Binary Tree Paths",
+      "titleSlug": "binary-tree-paths",
+      "difficulty": "Easy",
+      "topic": "Backtracking",
+      "tags": [
+        "String",
+        "Backtracking",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "canonical": null,
+      "readmeContent": "# [257] Binary Tree Paths\n**Difficulty:** Easy  |  **Acceptance:** 69.7%  |  **Likes:** 7415 / **Dislikes:** 362\n**Tags:** `String`, `Backtracking`, `Tree`, `Depth-First Search`, `Binary Tree`\n## Problem\nYou are given the root of a binary tree.\n\nReturn all root-to-leaf paths in any order.\n\nA leaf is a node with no children.\n\n&nbsp;\nExample 1:\n\nInput: root = [1,2,3,null,5]\nOutput: [\"1->2->5\",\"1->3\"]\n\nExample 2:\n\nInput: root = [1]\nOutput: [\"1\"]\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the tree is in the range [1, 100].\n\t-100 <= Node.val <= 100\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.2 MB (beats 80.8%)\n\n## Similar Problems\n\n- [Path Sum II](https://leetcode.com/problems/path-sum-ii/) — Medium\n- [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) — Medium\n- [Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/) — Medium\n",
+      "code": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def binaryTreePaths(self, root: TreeNode | None) -> list[str]:\n        res = []\n        def rtl(root, x):\n            nonlocal res\n            if root is None:\n                return\n            if root.left is None and root.right is None:\n                x.append(f\"{root.val}\")\n                res.append(\"\".join(x))\n                return\n            if root.left:\n                rtl(root.left, x + [f\"{root.val}->\"])\n            if root.right:\n                rtl(root.right, x + [f\"{root.val}->\"])\n            return\n        rtl(root, [])\n        return res",
+      "files": [
+        {
+          "path": "problems/lc-binary-tree-paths/lc-binary-tree-paths.py",
+          "content": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def binaryTreePaths(self, root: TreeNode | None) -> list[str]:\n        res = []\n        def rtl(root, x):\n            nonlocal res\n            if root is None:\n                return\n            if root.left is None and root.right is None:\n                x.append(f\"{root.val}\")\n                res.append(\"\".join(x))\n                return\n            if root.left:\n                rtl(root.left, x + [f\"{root.val}->\"])\n            if root.right:\n                rtl(root.right, x + [f\"{root.val}->\"])\n            return\n        rtl(root, [])\n        return res"
+        },
+        {
+          "path": "problems/lc-binary-tree-paths/README.md",
+          "content": "# [257] Binary Tree Paths\n**Difficulty:** Easy  |  **Acceptance:** 69.7%  |  **Likes:** 7415 / **Dislikes:** 362\n**Tags:** `String`, `Backtracking`, `Tree`, `Depth-First Search`, `Binary Tree`\n## Problem\nYou are given the root of a binary tree.\n\nReturn all root-to-leaf paths in any order.\n\nA leaf is a node with no children.\n\n&nbsp;\nExample 1:\n\nInput: root = [1,2,3,null,5]\nOutput: [\"1->2->5\",\"1->3\"]\n\nExample 2:\n\nInput: root = [1]\nOutput: [\"1\"]\n\n&nbsp;\nConstraints:\n\n\tThe number of nodes in the tree is in the range [1, 100].\n\t-100 <= Node.val <= 100\n## My Submission\n\n- Runtime: 0 ms (beats 100.0%)\n- Memory: 19.2 MB (beats 80.8%)\n\n## Similar Problems\n\n- [Path Sum II](https://leetcode.com/problems/path-sum-ii/) — Medium\n- [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) — Medium\n- [Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/) — Medium\n"
+        }
+      ],
+      "lang": {
+        "name": "Python3",
+        "ext": "py",
+        "slug": "python3"
+      },
+      "runtime": "0 ms",
+      "memory": "19.2 MB",
+      "runtimePct": 100,
+      "memoryPct": 80.8404,
+      "timestamp": 1797327932000,
+      "acRate": 69.7178257946556,
+      "likes": 7415,
+      "dislikes": 362,
+      "similar": [
+        {
+          "difficulty": "Medium",
+          "titleSlug": "path-sum-ii",
+          "title": "Path Sum II",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "smallest-string-starting-from-leaf",
+          "title": "Smallest String Starting From Leaf",
+          "isPaidOnly": false
+        },
+        {
+          "difficulty": "Medium",
+          "titleSlug": "step-by-step-directions-from-a-binary-tree-node-to-another",
+          "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+          "isPaidOnly": false
+        }
+      ],
+      "problemStatement": "<p>You are given the <code>root</code> of a binary tree.</p>\n\n<p>Return all <strong>root-to-leaf</strong> paths<em> </em>in <strong>any order</strong>.</p>\n\n<p>A <strong>leaf</strong> is a node with no children.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/03/12/paths-tree.jpg\" style=\"width: 207px; height: 293px;\" />\n<pre>\n<strong>Input:</strong> root = [1,2,3,null,5]\n<strong>Output:</strong> [&quot;1-&gt;2-&gt;5&quot;,&quot;1-&gt;3&quot;]\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> root = [1]\n<strong>Output:</strong> [&quot;1&quot;]\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li>The number of nodes in the tree is in the range <code>[1, 100]</code>.</li>\n\t<li><code>-100 &lt;= Node.val &lt;= 100</code></li>\n</ul>\n",
+      "elapsedSeconds": 0,
+      "hasSimilar": true,
+      "submissionsUrl": "https://leetcode.com/problems/binary-tree-paths/submissions/",
+      "notes": "",
+      "methodTitle": "",
+      "isDuplicate": false,
+      "duplicateOf": null,
+      "_requestAIReview": true,
+      "platform": "leetcode"
     },
     {
       "id": "lc-binary-tree-postorder-traversal",
@@ -6034,7 +6106,7 @@
       "runtimePct": 100,
       "memoryPct": 81.11280000000001,
       "timestamp": 1797325617000,
-      "acRate": 56.13288066697242,
+      "acRate": 56.13286899596559,
       "likes": 11043,
       "dislikes": 1227,
       "similar": [
@@ -6072,7 +6144,13 @@
       "isDuplicate": false,
       "duplicateOf": null,
       "_requestAIReview": true,
-      "platform": "leetcode"
+      "platform": "leetcode",
+      "_committedPaths": [
+        "problems/lc-path-sum/lc-path-sum.py",
+        "problems/lc-path-sum/README.md"
+      ],
+      "methods": [],
+      "manuallyEdited": false
     },
     {
       "id": "lc-permutation-in-string",
