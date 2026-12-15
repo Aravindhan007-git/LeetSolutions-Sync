@@ -22,7 +22,7 @@
 > Automatically tracked by [CodeLedger](https://codeledger.vkrishna04.me) — every problem solved, committed to Git.
 
 **[View Live Dashboard →](https://aravindhan007-git.github.io/LeetSolutions-Sync/)**
-*Last updated: Dec 14, 2026*
+*Last updated: Dec 15, 2026*
 
 [![CodeLedger](https://raw.githubusercontent.com/Life-Experimentalist/Code-Ledger/refs/heads/main/src/assets/images/social%20preview.png)](https://aravindhan007-git.github.io/LeetSolutions-Sync/)
 
@@ -48,16 +48,16 @@
 
 | Problem | Difficulty | Language | Platform | Date |
 |---------|-----------|----------|----------|------|
-| [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | Python3 | leetcode | Nov 27 |
-| [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Python3 | leetcode | Sep 18 |
-| [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Python3 | leetcode | Sep 18 |
-| [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Python3 | leetcode | Sep 16 |
-| [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | Python3 | leetcode | Jun 23 |
-| [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Python3 | leetcode | Jun 16 |
-| [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Python3 | leetcode | Jun 15 |
-| [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Python3 | leetcode | Jun 15 |
-| [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Python3 | leetcode | Jun 15 |
-| [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Python3 | leetcode | May 4 |
+| [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Python3 | leetcode | Dec 14 |
+| [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Easy | Python3 | leetcode | Dec 14 |
+| ? | Unknown | Python3 | leetcode | Dec 14 |
+| [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | Python3 | leetcode | Dec 13 |
+| [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | Python3 | leetcode | Dec 12 |
+| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Python3 | leetcode | Dec 11 |
+| [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Python3 | leetcode | Dec 10 |
+| [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Python3 | leetcode | Dec 10 |
+| [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | Python3 | leetcode | Dec 9 |
+| [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Python3 | leetcode | Dec 9 |
 
 ---
 
@@ -100,6 +100,7 @@ Built with [CodeLedger](https://codeledger.vkrishna04.me) · [⭐ Star the exten
 </div>
 
 <!-- CODELEDGER_AUTO_GENERATED_END -->
+
 
 
 
