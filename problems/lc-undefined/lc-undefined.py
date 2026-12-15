@@ -5,12 +5,21 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:
-        def tree(root):
-            if not root:
-                return 0
-            s = 0
-            if root.left and root.left.left is None and root.left.right is None:
-                s += root.left.val
-            return s + tree(root.left) + tree(root.right)
-        return tree(root)
+    def pathSum(self, root: TreeNode | None, targetSum: int) -> list[list[int]]:
+        res = []
+        def path(root,x):
+            if root is None:
+                return 
+            if root.left is None and root.right is None:
+                x.append(root.val)
+                if  sum(x) == targetSum:
+                    res.append(x)
+                    return
+    
+            if root.left:
+                path(root.left, x + [root.val])
+            if root.right:
+                path(root.right, x + [root.val])
+            return
+        path(root, [])
+        return res

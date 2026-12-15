@@ -5,9 +5,9 @@
 | Difficulty | Unknown |
 | Platform | Leetcode |
 | Problem ID | `lc-undefined` |
-| Solved | 2026-12-14 |
-| Runtime | 0 ms (beats 100%) |
-| Memory | 19.4 MB (beats 31.274100000000008%) |
+| Solved | 2026-12-15 |
+| Runtime | 4 ms (beats 13.831600000000002%) |
+| Memory | 23.7 MB (beats 10.498299999999977%) |
 
 ## Solutions
 
@@ -19,13 +19,22 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def sumOfLeftLeaves(self, root: TreeNode | None) -> int:
-        def tree(root):
-            if not root:
-                return 0
-            s = 0
-            if root.left and root.left.left is None and root.left.right is None:
-                s += root.left.val
-            return s + tree(root.left) + tree(root.right)
-        return tree(root)
+    def pathSum(self, root: TreeNode | None, targetSum: int) -> list[list[int]]:
+        res = []
+        def path(root,x):
+            if root is None:
+                return 
+            if root.left is None and root.right is None:
+                x.append(root.val)
+                if  sum(x) == targetSum:
+                    res.append(x)
+                    return
+    
+            if root.left:
+                path(root.left, x + [root.val])
+            if root.right:
+                path(root.right, x + [root.val])
+            return
+        path(root, [])
+        return res
 ```
