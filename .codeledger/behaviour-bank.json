@@ -729,6 +729,25 @@
       "Backtracking"
     ]
   },
+  "leetcode::path-sum": {
+    "difficulty": "Easy",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "path-sum",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797325745919
+      }
+    ],
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "leetcode::permutation-in-string": {
     "difficulty": "Medium",
     "lang": "Python3",
