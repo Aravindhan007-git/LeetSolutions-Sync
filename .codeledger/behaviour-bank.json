@@ -773,6 +773,25 @@
       "Binary Tree"
     ]
   },
+  "leetcode::path-sum-ii": {
+    "difficulty": "Medium",
+    "lang": "Python3",
+    "platform": "leetcode",
+    "slug": "path-sum-ii",
+    "solves": [
+      {
+        "elapsedSeconds": 0,
+        "lang": "Python3",
+        "ts": 1797328217071
+      }
+    ],
+    "tags": [
+      "Backtracking",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
   "leetcode::permutation-in-string": {
     "difficulty": "Medium",
     "lang": "Python3",
